@@ -185,7 +185,7 @@ function draw() {
   } else if (R.phase === 'reveal') {
     const s = X.songs[R.round];
     body = `<div class="card reveal">${s.cover ? `<img class="cover" src="${esc(s.cover)}" alt="">` : ''}<h2>${esc(s.title)}</h2><p>${esc(s.artist)}${s.year ? ' · ' + s.year : ''}</p>${X.solo && R.view?.me ? `<p><b>${R.view.me.lost ? 'You lost a life 💔' : R.view.me.correct ? 'You got it!' : 'No life lost'}</b></p>` : ''}</div>
-      ${err}<div class="stack"><button class="play" data-act="onnext">${!gameOver() ? 'Next song' : X.ko ? 'See the winner' : 'Final standings'}</button></div>
+      ${err}<p class="note" id="musictrail"></p><div class="stack"><button class="play" data-act="onnext">${!gameOver() ? 'Next song' : X.ko ? 'See the winner' : 'Final standings'}</button></div>
       ${X.ko ? koRow() : side()}`;
   } else {
     const list = R.view?.players || [];
@@ -320,6 +320,11 @@ async function reveal() {
     console.warn('Reveal music failed:', e);
     if (R === run && tok === R.tok && R.phase === 'reveal') { R.error = 'Reveal music: ' + (e.message || e); draw(); }
   });
+  // While this is being tracked down: a small line of what the reveal music did, shown on the reveal screen.
+  for (const wait of [1500, 4500]) setTimeout(() => {
+    const el = document.getElementById('musictrail'); const t = X.src.trail;
+    if (el && t && R === run && tok === R.tok) el.textContent = 'Music: ' + t.join(' > ');
+  }, wait);
 }
 
 export async function onlineClick(act, newSongs) {

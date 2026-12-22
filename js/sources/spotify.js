@@ -320,23 +320,34 @@ export class SpotifySource {
 
   // Reveal music: play the recognisable part of the song with a gentle fade-in, until stopped.
   async playOpen(song) {
+    const log = this.trail = [];
+    const mark = (m) => log.push(m);
+    mark('start');
     await this.halting;
+    mark('stop finished');
     const run = ++this.runId;
     const start = this.startMs(song, 'preview');
     this.cued = null;   // the song moves on; the next clip must re-cue
     await this.player.setVolume(0);
+    mark('volume 0');
     // One request that starts this song at this place, whatever the player was doing before. Seeking and resuming
     // the parked clip proved unreliable when the answer arrived while a clip was still playing.
     await api(`/me/player/play?device_id=${this.deviceId}`, { method: 'PUT', body: { uris: [song.uri], position_ms: start } });
-    if (run !== this.runId) return void this.player.pause().catch(() => {});
+    mark('play sent');
+    if (run !== this.runId) { mark('cancelled before it started'); return void this.player.pause().catch(() => {}); }
     const heard = await this.waitFor((s) => s && !s.paused && s.track_window.current_track?.id === song.id, 4000);
-    if (run !== this.runId) return;
-    if (!heard) throw new Error(this.lastError || 'Spotify would not play the song. Press Next song, or try again.');
+    if (run !== this.runId) { mark('cancelled while loading'); return; }
+    if (!heard) { mark('never started'); throw new Error(this.lastError || 'Spotify would not play the song. Press Next song, or try again.'); }
+    mark('playing');
     document.body.classList.add('party');
     for (let i = 1; i <= 8 && run === this.runId; i++) {
       await this.player.setVolume(this.vol * i / 8);
       await sleep(140);
     }
+    mark(run === this.runId ? 'faded in' : 'cut off during fade');
+    await sleep(2500);
+    const s = await this.player.getCurrentState().catch(() => null);
+    mark('after 3s: ' + (s ? (s.paused ? 'PAUSED' : 'playing') + ', volume ' + Math.round((await this.player.getVolume().catch(() => -1)) * 100) + '%' : 'no player state'));
   }
   // Look the victory song up ahead of time, so nothing has to be searched for on the final screen.
   async findAnthem() {
