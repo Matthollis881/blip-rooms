@@ -321,21 +321,23 @@ export class SpotifySource {
   // Reveal music: play the recognisable part of the song with a gentle fade-in, until stopped.
   async playOpen(song) {
     await this.halting;
-    if (!this.cued || this.cued.id !== song.id) await this.cue(song, 'preview');
     const run = ++this.runId;
     const start = this.startMs(song, 'preview');
+    this.cued = null;   // the song moves on; the next clip must re-cue
     await this.player.setVolume(0);
-    await this.player.seek(start);
+    // One request that starts this song at this place, whatever the player was doing before. Seeking and resuming
+    // the parked clip proved unreliable when the answer arrived while a clip was still playing.
+    await api(`/me/player/play?device_id=${this.deviceId}`, { method: 'PUT', body: { uris: [song.uri], position_ms: start } });
+    if (run !== this.runId) return void this.player.pause().catch(() => {});
+    const heard = await this.waitFor((s) => s && !s.paused && s.track_window.current_track?.id === song.id, 4000);
     if (run !== this.runId) return;
-    await this.player.resume();
-    this.cued = null;   // the song has moved on; the next clip must re-cue
+    if (!heard) throw new Error(this.lastError || 'Spotify would not play the song. Press Next song, or try again.');
     document.body.classList.add('party');
     for (let i = 1; i <= 8 && run === this.runId; i++) {
       await this.player.setVolume(this.vol * i / 8);
       await sleep(140);
     }
   }
-
   // Look the victory song up ahead of time, so nothing has to be searched for on the final screen.
   async findAnthem() {
     try { this.anthem = this.anthem || await this.findTrack(ANTHEM[0], ANTHEM[1]); } catch { /* tried again when it is needed */ }
@@ -364,6 +366,9 @@ export class SpotifySource {
     const p = this.player;
     if (!p) return;
     // Whatever plays next waits for this to finish, or its pause could land after the next song has started.
-    this.halting = Promise.resolve(p.pause()).catch(() => {}).then(() => p.setVolume(this.vol)).catch(() => {});
+    this.halting = Promise.race([
+      Promise.resolve(p.pause()).catch(() => {}).then(() => p.setVolume(this.vol)).catch(() => {}),
+      sleep(1500),     // never let a slow answer from Spotify hold up the next song
+    ]);
   }
 }

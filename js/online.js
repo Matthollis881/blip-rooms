@@ -185,7 +185,7 @@ function draw() {
   } else if (R.phase === 'reveal') {
     const s = X.songs[R.round];
     body = `<div class="card reveal">${s.cover ? `<img class="cover" src="${esc(s.cover)}" alt="">` : ''}<h2>${esc(s.title)}</h2><p>${esc(s.artist)}${s.year ? ' · ' + s.year : ''}</p>${X.solo && R.view?.me ? `<p><b>${R.view.me.lost ? 'You lost a life 💔' : R.view.me.correct ? 'You got it!' : 'No life lost'}</b></p>` : ''}</div>
-      <div class="stack"><button class="play" data-act="onnext">${!gameOver() ? 'Next song' : X.ko ? 'See the winner' : 'Final standings'}</button></div>
+      ${err}<div class="stack"><button class="play" data-act="onnext">${!gameOver() ? 'Next song' : X.ko ? 'See the winner' : 'Final standings'}</button></div>
       ${X.ko ? koRow() : side()}`;
   } else {
     const list = R.view?.players || [];
@@ -315,7 +315,11 @@ async function reveal() {
   if (R !== run || tok !== R.tok) return;
   draw();
   if (R.view?.players.some((p) => p.gained)) X.confetti();
-  Promise.resolve(X.src.playOpen?.(X.songs[R.round])).catch(() => {});
+  // If the reveal music cannot start, say why on screen instead of staying silent.
+  Promise.resolve(X.src.playOpen?.(X.songs[R.round])).catch((e) => {
+    console.warn('Reveal music failed:', e);
+    if (R === run && tok === R.tok && R.phase === 'reveal') { R.error = 'Reveal music: ' + (e.message || e); draw(); }
+  });
 }
 
 export async function onlineClick(act, newSongs) {
