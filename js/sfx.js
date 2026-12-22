@@ -223,13 +223,23 @@ export function menuMusic() {
   const check = () => {
     const onMenu = !!document.querySelector('.logo, #onstart');
     button.hidden = !onMenu;
-    button.textContent = muted ? '\u266A\u0338' : '\u266A';
+    const waiting = onMenu && !muted && (!ctx || ctx.state !== 'running');   // no click or tap yet, so the browser is holding the sound back
+    button.textContent = waiting ? '\u266A Tap for music' : muted ? '\u266A\u0338' : '\u266A';
     button.title = muted ? 'Turn the music on' : 'Turn the music off';
     button.classList.toggle('off', muted);
+    button.classList.toggle('wait', waiting);
     if (onMenu && !muted) startMenu(); else stopMenu();
   };
   // Browsers only allow sound after a click or key press, so the music begins with the first one.
-  for (const ev of ['pointerdown', 'keydown']) addEventListener(ev, () => { if (!menu) check(); }, { capture: true });
+  // Phones and tablets only count a finished tap (touchend or click), so listen for all of them, and play a
+  // silent blip inside the tap, which is what unlocks sound on iPhones and iPads.
+  const unlock = () => {
+    if (start() && !unlock.done) {
+      try { const s = ctx.createBufferSource(); s.buffer = ctx.createBuffer(1, 1, 22050); s.connect(ctx.destination); s.start(0); unlock.done = true; } catch { /* fine */ }
+    }
+    check();
+  };
+  for (const ev of ['pointerdown', 'touchend', 'click', 'keydown']) addEventListener(ev, () => { if (ctx?.state !== 'running') unlock(); }, { capture: true });
   setInterval(check, 400);
   check();
 }

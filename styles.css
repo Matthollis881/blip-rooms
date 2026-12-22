@@ -333,3 +333,4 @@ select{width:100%;margin-top:10px;background:#3a1a8a;border:1px solid var(--line
 #musicbtn.off{opacity:.55}
 #musicbtn:hover{background:rgba(60,30,110,.7)}
 #musicbtn[hidden]{display:none}
+#musicbtn.wait{width:auto;padding:0 14px;border-radius:19px;font-size:14px;animation:fx-glow 1.6s ease-in-out infinite}
