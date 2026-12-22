@@ -104,7 +104,7 @@ function joinScreen(error = '') {
       store.set('blip-name', name); store.set('blip-pid-' + c, r.pid); pid = r.pid;
       if (c !== code) history.replaceState(null, '', '/?c=' + c);
       songs = []; shown = ''; tick();
-    } catch { joinScreen('Could not reach the game. Are you on the same Wi-Fi?'); }
+    } catch { joinScreen('Could not reach the game. Check your connection and try again.'); }
   };
 }
 

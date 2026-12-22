@@ -6,8 +6,12 @@ services:
     buildCommand: echo "nothing to install"
     startCommand: python -B cloud.py
     healthCheckPath: /healthz
+    disk:
+      name: blip-data        # keeps the overall leaderboard between restarts
+      mountPath: /data
+      sizeGB: 1
     envVars:
-      - key: BLIP_HOST_KEY
-        generateValue: true
+      - key: BLIP_DATA
+        value: /data
       - key: BLIP_PUBLIC_URL
-        sync: false           # you type this in once, after Render shows the address
+        value: https://blip-rooms.onrender.com

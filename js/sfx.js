@@ -1,0 +1,149 @@
+// Right and wrong answer sounds, made on the spot so there are no sound files to load.
+let ctx = null;
+
+let band = null;   // the fanfare has its own volume control so it can be cut off early
+
+function note(freq, at, len, type, volume, slideTo, out) {
+  const t = ctx.currentTime + at;
+  const osc = ctx.createOscillator(), gain = ctx.createGain();
+  osc.type = type;
+  osc.frequency.setValueAtTime(freq, t);
+  if (slideTo) osc.frequency.linearRampToValueAtTime(slideTo, t + len);
+  gain.gain.setValueAtTime(0, t);
+  gain.gain.linearRampToValueAtTime(volume, t + 0.01);
+  gain.gain.exponentialRampToValueAtTime(0.001, t + len);
+  osc.connect(gain).connect(out || ctx.destination);
+  osc.start(t);
+  osc.stop(t + len + 0.02);
+}
+
+function start() {
+  try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); ctx.resume(); return true; } catch { return false; }
+}
+
+// A bright rising chime.
+export function right() {
+  if (!start()) return;
+  [659, 880, 1319].forEach((f, i) => note(f, i * 0.09, 0.3, 'triangle', 0.3));
+}
+
+// A low falling buzz.
+export function wrong() {
+  if (!start()) return;
+  note(196, 0, 0.18, 'sawtooth', 0.16, 165);
+  note(147, 0.19, 0.34, 'sawtooth', 0.16, 98);
+}
+
+// Victory music for the final screen: a short original piece for brass, strings, drums and a cheering crowd,
+// all built here with a concert-hall echo, so there are still no sound files to load.
+const hz = (n) => 440 * 2 ** ((n - 69) / 12);   // n is a MIDI note number (60 = middle C)
+
+export function orchestra(ac) {
+  const out = ac.createGain();
+  const comp = ac.createDynamicsCompressor();
+  out.connect(comp).connect(ac.destination);
+  // The hall: two seconds of fading noise used as an echo.
+  const hall = ac.createConvolver(), wet = ac.createGain();
+  const ir = ac.createBuffer(2, ac.sampleRate * 2, ac.sampleRate);
+  for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length) ** 3; }
+  hall.buffer = ir;
+  wet.gain.value = 0.3;
+  hall.connect(wet).connect(out);
+  const dry = ac.createGain();
+  dry.connect(out); dry.connect(hall);
+
+  const hiss = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate);
+  const h = hiss.getChannelData(0); for (let i = 0; i < h.length; i++) h[i] = Math.random() * 2 - 1;
+  const t0 = ac.currentTime + 0.05;
+
+  const env = (at, attack, len, peak, release) => {
+    const g = ac.createGain();
+    g.gain.setValueAtTime(0, t0 + at);
+    g.gain.linearRampToValueAtTime(peak, t0 + at + attack);
+    g.gain.linearRampToValueAtTime(peak * 0.75, t0 + at + Math.max(len, attack + 0.01));
+    g.gain.linearRampToValueAtTime(0, t0 + at + len + release);
+    return g;
+  };
+  const filter = (type, freq, q = 0.7) => { const f = ac.createBiquadFilter(); f.type = type; f.frequency.value = freq; f.Q.value = q; return f; };
+
+  // Several slightly out-of-tune players on each note is what makes it sound like a section.
+  const section = (n, at, len, peak, attack, bright, release) => {
+    const low = filter('lowpass', 500);
+    low.frequency.setValueAtTime(500, t0 + at);
+    low.frequency.linearRampToValueAtTime(bright, t0 + at + attack * 1.5);
+    low.frequency.linearRampToValueAtTime(bright * 0.6, t0 + at + len + release);
+    const g = env(at, attack, len, peak, release);
+    low.connect(g).connect(dry);
+    const vib = ac.createOscillator(), depth = ac.createGain();
+    vib.frequency.value = 5.2; depth.gain.value = hz(n) * 0.004;
+    vib.connect(depth); vib.start(t0 + at); vib.stop(t0 + at + len + release);
+    [-9, 0, 8].forEach((cents) => {
+      const o = ac.createOscillator();
+      o.type = 'sawtooth'; o.frequency.value = hz(n); o.detune.value = cents;
+      depth.connect(o.frequency);
+      o.connect(low); o.start(t0 + at); o.stop(t0 + at + len + release);
+    });
+  };
+  const brass = (n, at, len, peak = 0.09) => section(n, at, len, peak, 0.05, 2600, 0.18);
+  const strings = (n, at, len, peak = 0.028) => section(n, at, len, peak, 0.35, 1800, 0.6);
+
+  const noise = (at, len, peak, type, freq, attack = 0.005, q = 0.7) => {
+    const s = ac.createBufferSource(); s.buffer = hiss; s.loop = true;
+    const g = ac.createGain();
+    g.gain.setValueAtTime(0, t0 + at);
+    g.gain.linearRampToValueAtTime(peak, t0 + at + attack);
+    g.gain.exponentialRampToValueAtTime(0.0005, t0 + at + len);
+    s.connect(filter(type, freq, q)).connect(g).connect(dry);
+    s.start(t0 + at, Math.random()); s.stop(t0 + at + len + 0.05);
+  };
+  const timpani = (n, at, peak = 0.5) => {
+    const o = ac.createOscillator();
+    o.frequency.setValueAtTime(hz(n) * 1.3, t0 + at);
+    o.frequency.exponentialRampToValueAtTime(hz(n), t0 + at + 0.09);
+    const g = env(at, 0.005, 0.1, peak, 0.9);
+    o.connect(g).connect(dry); o.start(t0 + at); o.stop(t0 + at + 1.1);
+    noise(at, 0.18, peak * 0.3, 'lowpass', 380);
+  };
+  const crash = (at, peak = 0.22) => noise(at, 2.6, peak, 'highpass', 4200);
+
+  // Drum roll building into the first chord
+  for (let i = 0; i < 16; i++) noise(i * 0.055, 0.09, 0.03 + i * 0.01, 'bandpass', 1900, 0.004, 0.9);
+  const b = 0.5;          // one beat, in seconds
+  const start = 0.9;
+  const at = (beat) => start + beat * b;
+  // Trumpets: the tune
+  [[67, 0, 0.3], [67, 0.33, 0.3], [67, 0.66, 0.3], [72, 1, 1.8], [67, 3, 0.9], [76, 4, 1.4], [74, 5.5, 0.45], [72, 6, 0.9], [77, 7, 0.9],
+    [76, 8, 0.9], [74, 9, 0.9], [79, 10, 4.5]].forEach(([n, a, l]) => brass(n, at(a), l * b));
+  // Horns and trombones underneath
+  [[[60, 64], 1, 2.8], [[60, 64], 4, 2.8], [[65, 69], 7, 0.9], [[64, 67], 8, 0.9], [[65, 67, 71], 9, 0.9], [[60, 64, 67, 72], 10, 4.5]]
+    .forEach(([ns, a, l]) => ns.forEach((n) => brass(n, at(a), l * b, 0.045)));
+  // Strings and bass
+  [[[48, 55, 64, 76], 1, 2.9], [[45, 57, 64, 72], 4, 2.9], [[41, 57, 65, 77], 7, 0.9], [[43, 55, 64, 76], 8, 0.9], [[43, 55, 65, 74], 9, 0.9],
+    [[36, 48, 55, 64, 72, 84], 10, 4.8]].forEach(([ns, a, l]) => ns.forEach((n) => strings(n, at(a), l * b)));
+  [[36, 1], [43, 3], [45, 4], [41, 7], [43, 8], [43, 9], [36, 10]].forEach(([n, a]) => timpani(n, at(a)));
+  crash(at(1)); crash(at(10), 0.3);
+  for (let i = 0; i < 9; i++) timpani(36, at(10.25 + i * 0.25), 0.1 + i * 0.03);
+  timpani(36, at(12.75), 0.55); crash(at(12.75), 0.2);
+
+  // The crowd: a swelling roar with clapping
+  noise(at(10), 4.5, 0.12, 'bandpass', 900, 1.1, 0.5);
+  noise(at(10.4), 4, 0.06, 'bandpass', 2400, 1.3, 0.8);
+  for (let i = 0; i < 420; i++) {
+    const when = at(10) + Math.random() ** 0.8 * 4;
+    noise(when, 0.03 + Math.random() * 0.02, 0.02 + Math.random() * 0.05, 'bandpass', 1100 + Math.random() * 1800, 0.002, 1.2);
+  }
+  return out;
+}
+
+// With Spotify connected the real record plays; demo mode, or any trouble, gets the orchestral piece.
+export function victory(source) {
+  hush();
+  const fallback = () => { if (start()) band = orchestra(ctx); };
+  if (!source?.playAnthem) return fallback();
+  source.playAnthem().catch((e) => { console.warn('Victory song failed:', e); fallback(); });
+}
+
+export function hush() {
+  band?.disconnect();
+  band = null;
+}

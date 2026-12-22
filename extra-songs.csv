@@ -1,0 +1,1964 @@
+# Add songs here, one per line:  title,artist,year   (year = original release year)
+# Lines starting with # are ignored. Songs are found on Spotify and added to the library
+# the next time Blip loads "Blip hits". Raise LIBRARY_LIMIT in js/config.js to include them.
+title,artist,year
+# --- Classic and hand-picked songs (with release years) ---
+Yesterday,The Beatles,1965
+Help!,The Beatles,1965
+Come Together,The Beatles,1969
+Here Comes the Sun,The Beatles,1969
+Twist and Shout,The Beatles,1963
+All You Need Is Love,The Beatles,1967
+Penny Lane,The Beatles,1967
+Paint It Black,The Rolling Stones,1966
+Sympathy for the Devil,The Rolling Stones,1968
+Hey Joe,The Jimi Hendrix Experience,1966
+Purple Haze,The Jimi Hendrix Experience,1967
+The Sound of Silence,Simon & Garfunkel,1965
+Mrs. Robinson,Simon & Garfunkel,1968
+What a Wonderful World,Louis Armstrong,1967
+Stand by Me,Ben E. King,1961
+California Dreamin',The Mamas & The Papas,1965
+Light My Fire,The Doors,1967
+Born to Be Wild,Steppenwolf,1968
+Sunshine of Your Love,Cream,1967
+Space Oddity,David Bowie,1969
+Fortunate Son,Creedence Clearwater Revival,1969
+Proud Mary,Creedence Clearwater Revival,1969
+I Heard It Through the Grapevine,Marvin Gaye,1968
+Dancing in the Street,Martha and The Vandellas,1964
+You Really Got Me,The Kinks,1964
+My Generation,The Who,1965
+God Only Knows,The Beach Boys,1966
+Mr. Tambourine Man,The Byrds,1965
+The Times They Are a-Changin',Bob Dylan,1964
+Be My Baby,The Ronettes,1963
+Baby Love,The Supremes,1964
+You Can't Hurry Love,The Supremes,1966
+Ain't Too Proud to Beg,The Temptations,1966
+House of the Rising Sun,The Animals,1964
+(Sittin' On) The Dock of the Bay,Otis Redding,1968
+Don't Stop Me Now,Queen,1978
+Killer Queen,Queen,1974
+Somebody to Love,Queen,1976
+Crazy Little Thing Called Love,Queen,1979
+Dream On,Aerosmith,1973
+Walk This Way,Aerosmith,1975
+Layla,Derek and the Dominos,1970
+Whole Lotta Love,Led Zeppelin,1969
+Black Dog,Led Zeppelin,1971
+Immigrant Song,Led Zeppelin,1970
+Paranoid,Black Sabbath,1970
+Iron Man,Black Sabbath,1970
+Sweet Home Alabama,Lynyrd Skynyrd,1974
+Free Bird,Lynyrd Skynyrd,1973
+More Than a Feeling,Boston,1976
+Barracuda,Heart,1977
+Dreams,Fleetwood Mac,1977
+Rhiannon,Fleetwood Mac,1975
+Don't Stop,Fleetwood Mac,1977
+Life in the Fast Lane,Eagles,1976
+Take It Easy,Eagles,1972
+Your Song,Elton John,1970
+Tiny Dancer,Elton John,1971
+Crocodile Rock,Elton John,1972
+Goodbye Yellow Brick Road,Elton John,1973
+Bennie and the Jets,Elton John,1973
+Heroes,David Bowie,1977
+Life on Mars?,David Bowie,1971
+Starman,David Bowie,1972
+Jolene,Dolly Parton,1973
+I Feel Love,Donna Summer,1977
+Le Freak,Chic,1978
+Good Times,Chic,1979
+Boogie Wonderland,"Earth, Wind & Fire",1979
+Night Fever,Bee Gees,1977
+How Deep Is Your Love,Bee Gees,1977
+You Should Be Dancing,Bee Gees,1976
+Mamma Mia,ABBA,1975
+Waterloo,ABBA,1974
+Fernando,ABBA,1976
+"Knowing Me, Knowing You",ABBA,1977
+"Money, Money, Money",ABBA,1976
+The Winner Takes It All,ABBA,1980
+SOS,ABBA,1975
+Super Trouper,ABBA,1980
+Thank You for the Music,ABBA,1977
+Piano Man,Billy Joel,1973
+Just the Way You Are,Billy Joel,1977
+Wish You Were Here,Pink Floyd,1975
+Comfortably Numb,Pink Floyd,1979
+Money,Pink Floyd,1973
+Heart of Glass,Blondie,1978
+Call Me,Blondie,1980
+London Calling,The Clash,1979
+Anarchy in the U.K.,Sex Pistols,1976
+Roxanne,The Police,1978
+Message in a Bottle,The Police,1979
+Riders on the Storm,The Doors,1971
+Born to Run,Bruce Springsteen,1975
+Maggie May,Rod Stewart,1971
+Sultans of Swing,Dire Straits,1978
+Lola,The Kinks,1970
+Brown Eyed Girl,Van Morrison,1967
+Moondance,Van Morrison,1970
+Let's Stay Together,Al Green,1972
+Ain't No Sunshine,Bill Withers,1971
+Lean on Me,Bill Withers,1972
+Lovely Day,Bill Withers,1977
+Three Little Birds,Bob Marley & The Wailers,1977
+"No Woman, No Cry",Bob Marley & The Wailers,1974
+Redemption Song,Bob Marley & The Wailers,1980
+Is This Love,Bob Marley & The Wailers,1978
+Don't You Want Me,The Human League,1981
+Tainted Love,Soft Cell,1981
+Blue Monday,New Order,1983
+Love Will Tear Us Apart,Joy Division,1980
+Just Can't Get Enough,Depeche Mode,1981
+Enjoy the Silence,Depeche Mode,1990
+Personal Jesus,Depeche Mode,1989
+Karma Chameleon,Culture Club,1983
+Careless Whisper,George Michael,1984
+Faith,George Michael,1987
+Last Christmas,Wham!,1984
+Relax,Frankie Goes to Hollywood,1983
+Bette Davis Eyes,Kim Carnes,1981
+Jessie's Girl,Rick Springfield,1981
+Rosanna,Toto,1982
+Take My Breath Away,Berlin,1986
+Footloose,Kenny Loggins,1984
+Danger Zone,Kenny Loggins,1986
+Flashdance... What a Feeling,Irene Cara,1983
+Ghostbusters,Ray Parker Jr.,1984
+The Final Countdown,Europe,1986
+Jump,Van Halen,1983
+Panama,Van Halen,1984
+Here I Go Again,Whitesnake,1987
+Welcome to the Jungle,Guns N' Roses,1987
+Paradise City,Guns N' Roses,1987
+Pour Some Sugar on Me,Def Leppard,1987
+You Give Love a Bad Name,Bon Jovi,1986
+Ace of Spades,Motörhead,1980
+Run to the Hills,Iron Maiden,1982
+Master of Puppets,Metallica,1986
+Highway to Hell,AC/DC,1979
+You Shook Me All Night Long,AC/DC,1980
+Thunderstruck,AC/DC,1990
+Beat It,Michael Jackson,1982
+Smooth Criminal,Michael Jackson,1987
+Bad,Michael Jackson,1987
+Man in the Mirror,Michael Jackson,1987
+Material Girl,Madonna,1984
+Into the Groove,Madonna,1985
+La Isla Bonita,Madonna,1987
+Papa Don't Preach,Madonna,1986
+Like a Prayer,Madonna,1989
+Vogue,Madonna,1990
+Holiday,Madonna,1983
+Kiss,Prince,1986
+When Doves Cry,Prince,1984
+Little Red Corvette,Prince,1983
+1999,Prince,1982
+I Wanna Dance with Somebody,Whitney Houston,1987
+How Will I Know,Whitney Houston,1985
+Time After Time,Cyndi Lauper,1983
+True Colors,Cyndi Lauper,1986
+Pride (In the Name of Love),U2,1984
+I Still Haven't Found What I'm Looking For,U2,1987
+Where the Streets Have No Name,U2,1987
+One,U2,1991
+Beautiful Day,U2,2000
+Money for Nothing,Dire Straits,1985
+Walk of Life,Dire Straits,1985
+Come On Eileen,Dexys Midnight Runners,1982
+Everybody Wants to Rule the World,Tears for Fears,1985
+Shout,Tears for Fears,1984
+Mad World,Tears for Fears,1982
+Video Killed the Radio Star,The Buggles,1979
+Heaven Is a Place on Earth,Belinda Carlisle,1987
+Our House,Madness,1982
+Sledgehammer,Peter Gabriel,1986
+Invisible Touch,Genesis,1986
+Against All Odds,Phil Collins,1984
+In the Air Tonight,Phil Collins,1981
+Another Day in Paradise,Phil Collins,1989
+Eye in the Sky,The Alan Parsons Project,1982
+Don't Dream It's Over,Crowded House,1986
+Never Tear Us Apart,INXS,1987
+Need You Tonight,INXS,1987
+Down Under,Men at Work,1981
+Running Up That Hill (A Deal with God),Kate Bush,1985
+Fast Car,Tracy Chapman,1988
+Come as You Are,Nirvana,1991
+Lithium,Nirvana,1991
+Heart-Shaped Box,Nirvana,1993
+Under the Bridge,Red Hot Chili Peppers,1991
+Californication,Red Hot Chili Peppers,1999
+Give It Away,Red Hot Chili Peppers,1991
+Scar Tissue,Red Hot Chili Peppers,1999
+Alive,Pearl Jam,1991
+Jeremy,Pearl Jam,1991
+Even Flow,Pearl Jam,1991
+Man in the Box,Alice in Chains,1990
+Plush,Stone Temple Pilots,1992
+Everlong,Foo Fighters,1997
+Learn to Fly,Foo Fighters,1999
+My Hero,Foo Fighters,1997
+Basket Case,Green Day,1994
+Good Riddance (Time of Your Life),Green Day,1997
+Song 2,Blur,1997
+Girls & Boys,Blur,1994
+Common People,Pulp,1995
+Champagne Supernova,Oasis,1995
+Live Forever,Oasis,1994
+Born Slippy .NUXX,Underworld,1996
+Block Rockin' Beats,The Chemical Brothers,1997
+Firestarter,The Prodigy,1996
+Breathe,The Prodigy,1996
+Be My Lover,La Bouche,1995
+What Is Love,Haddaway,1993
+Rhythm Is a Dancer,Snap!,1992
+No Limit,2 Unlimited,1993
+Cotton Eye Joe,Rednex,1994
+Macarena,Los del Río,1993
+Barbie Girl,Aqua,1997
+Blue (Da Ba Dee),Eiffel 65,1998
+Sandstorm,Darude,1999
+Everybody (Backstreet's Back),Backstreet Boys,1997
+As Long as You Love Me,Backstreet Boys,1997
+Bye Bye Bye,*NSYNC,2000
+It's Gonna Be Me,*NSYNC,2000
+Say My Name,Destiny's Child,1999
+Survivor,Destiny's Child,2001
+"Bills, Bills, Bills",Destiny's Child,1999
+I Will Always Love You,Whitney Houston,1992
+I'll Be There for You,The Rembrandts,1995
+Nothing Compares 2 U,Sinéad O'Connor,1990
+Ironic,Alanis Morissette,1995
+You Oughta Know,Alanis Morissette,1995
+Linger,The Cranberries,1993
+Fade Into You,Mazzy Star,1993
+Say It Ain't So,Weezer,1994
+Buddy Holly,Weezer,1994
+Semi-Charmed Life,Third Eye Blind,1997
+Self Esteem,The Offspring,1994
+Pretty Fly (for a White Guy),The Offspring,1998
+All Star,Smash Mouth,1999
+Iris,Goo Goo Dolls,1998
+MMMBop,Hanson,1997
+Say You'll Be There,Spice Girls,1996
+Stop,Spice Girls,1997
+Spice Up Your Life,Spice Girls,1997
+Back for Good,Take That,1995
+Never Forget,Take That,1995
+Pray,Take That,1993
+Angels,Robbie Williams,1997
+Millennium,Robbie Williams,1998
+Rock DJ,Robbie Williams,2000
+Killing Me Softly with His Song,Fugees,1996
+Ready or Not,Fugees,1996
+Regulate,Warren G,1994
+Gin and Juice,Snoop Dogg,1994
+Juicy,The Notorious B.I.G.,1994
+Big Poppa,The Notorious B.I.G.,1994
+California Love,2Pac,1995
+Dear Mama,2Pac,1995
+Jump Around,House of Pain,1992
+Informer,Snow,1992
+Ice Ice Baby,Vanilla Ice,1990
+U Can't Touch This,MC Hammer,1990
+The Scientist,Coldplay,2002
+Yellow,Coldplay,2000
+Speed of Sound,Coldplay,2005
+Hey There Delilah,Plain White T's,2005
+Sk8er Boi,Avril Lavigne,2002
+Complicated,Avril Lavigne,2002
+Girlfriend,Avril Lavigne,2007
+Bring Me to Life,Evanescence,2003
+My Immortal,Evanescence,2003
+Numb,Linkin Park,2003
+In the End,Linkin Park,2000
+Crawling,Linkin Park,2000
+Chop Suey!,System of a Down,2001
+Toxicity,System of a Down,2001
+Last Resort,Papa Roach,2000
+Kryptonite,3 Doors Down,2000
+How You Remind Me,Nickelback,2001
+Photograph,Nickelback,2005
+Drops of Jupiter (Tell Me),Train,2001
+"Hey, Soul Sister",Train,2009
+SOS,Rihanna,2006
+Don't Stop the Music,Rihanna,2007
+We Found Love,Rihanna,2011
+Only Girl (In the World),Rihanna,2010
+Work,Rihanna,2016
+Stronger,Kanye West,2007
+Gold Digger,Kanye West,2005
+Heartless,Kanye West,2008
+Drop It Like It's Hot,Snoop Dogg,2004
+Hollaback Girl,Gwen Stefani,2004
+Hung Up,Madonna,2005
+SexyBack,Justin Timberlake,2006
+Cry Me a River,Justin Timberlake,2002
+Rock Your Body,Justin Timberlake,2002
+Mirrors,Justin Timberlake,2013
+Lollipop,Lil Wayne,2008
+Empire State of Mind,JAY-Z,2009
+99 Problems,JAY-Z,2003
+Bad Day,Daniel Powter,2005
+You're Beautiful,James Blunt,2005
+Mad World,Gary Jules,2001
+Last Nite,The Strokes,2001
+Reptilia,The Strokes,2003
+I Bet You Look Good on the Dancefloor,Arctic Monkeys,2005
+Do I Wanna Know?,Arctic Monkeys,2013
+R U Mine?,Arctic Monkeys,2012
+505,Arctic Monkeys,2007
+Float On,Modest Mouse,2004
+Maps,Yeah Yeah Yeahs,2003
+Electric Feel,MGMT,2007
+Kids,MGMT,2007
+Somebody Told Me,The Killers,2004
+When You Were Young,The Killers,2006
+Human,The Killers,2008
+Sex on Fire,Kings of Leon,2008
+Ms. Jackson,Outkast,2000
+Lady Marmalade,Christina Aguilera,2001
+Beautiful,Christina Aguilera,2002
+Oops!... I Did It Again,Britney Spears,2000
+Womanizer,Britney Spears,2008
+Irreplaceable,Beyoncé,2006
+Halo,Beyoncé,2008
+Dilemma,Nelly,2002
+Hot In Herre,Nelly,2002
+Candy Shop,50 Cent,2005
+Get the Party Started,P!nk,2001
+So What,P!nk,2008
+Stan,Eminem,2000
+Without Me,Eminem,2002
+Mockingbird,Eminem,2004
+Fallin',Alicia Keys,2001
+If I Ain't Got You,Alicia Keys,2003
+Dark Horse,Katy Perry,2013
+Roar,Katy Perry,2013
+California Gurls,Katy Perry,2010
+Wrecking Ball,Miley Cyrus,2013
+We Can't Stop,Miley Cyrus,2013
+Bad Romance,Lady Gaga,2009
+Just Dance,Lady Gaga,2008
+Love Me Like You Do,Ellie Goulding,2015
+Lights,Ellie Goulding,2010
+Shut Up and Dance,WALK THE MOON,2014
+Take Me to Church,Hozier,2013
+Riptide,Vance Joy,2013
+Budapest,George Ezra,2013
+Ho Hey,The Lumineers,2012
+Little Talks,Of Monsters and Men,2011
+Pompeii,Bastille,2013
+Demons,Imagine Dragons,2012
+Believer,Imagine Dragons,2017
+Thunder,Imagine Dragons,2017
+Lean On,Major Lazer,2015
+Wake Me Up,Avicii,2013
+Titanium,David Guetta,2011
+This Is What You Came For,Calvin Harris,2016
+Say You Won't Let Go,James Arthur,2016
+All of Me,John Legend,2013
+Good Days,SZA,2020
+Montero (Call Me By Your Name),Lil Nas X,2021
+Bad Habits,Ed Sheeran,2021
+Easy on Me,Adele,2021
+About Damn Time,Lizzo,2022
+Break My Soul,Beyoncé,2022
+Calm Down,Rema,2022
+Snooze,SZA,2022
+Paint The Town Red,Doja Cat,2023
+Say So,Doja Cat,2019
+Please Please Please,Sabrina Carpenter,2024
+Beautiful Things,Benson Boone,2024
+Too Sweet,Hozier,2024
+A Bar Song (Tipsy),Shaboozey,2024
+Not Like Us,Kendrick Lamar,2024
+Dance The Night,Dua Lipa,2023
+# --- Recent hits, 2016-2025 (added for a younger audience) ---
+Butter,BTS,2021
+Dynamite,BTS,2020
+Kiss Me More,Doja Cat,2021
+Leave The Door Open,Silk Sonic,2021
+Positions,Ariana Grande,2020
+34+35,Ariana Grande,2020
+Take My Breath,The Weeknd,2021
+Die For You,The Weeknd,2016
+Timeless,The Weeknd,2024
+Deja Vu,Olivia Rodrigo,2021
+bad idea right?,Olivia Rodrigo,2023
+Physical,Dua Lipa,2020
+Break My Heart,Dua Lipa,2020
+New Rules,Dua Lipa,2017
+Houdini,Dua Lipa,2023
+Illusion,Dua Lipa,2024
+Training Season,Dua Lipa,2024
+Mood,24kGoldn,2020
+Adore You,Harry Styles,2019
+Golden,Harry Styles,2019
+Late Night Talking,Harry Styles,2022
+Matilda,Harry Styles,2022
+Sign of the Times,Harry Styles,2017
+Oh My God,Adele,2021
+Without You,The Kid LAROI,2021
+That's What I Want,Lil Nas X,2021
+Cold Heart (PNAU Remix),Elton John,2021
+Enemy,Imagine Dragons,2021
+Beggin',Måneskin,2021
+abcdefu,GAYLE,2021
+Ghost,Justin Bieber,2021
+Hold On,Justin Bieber,2021
+Fancy Like,Walker Hayes,2021
+Need To Know,Doja Cat,2021
+Woman,Doja Cat,2021
+Beautiful Mistakes,Maroon 5,2021
+We Don't Talk About Bruno,Encanto - Cast,2021
+Surface Pressure,Jessica Darrow,2021
+Hold Me Closer,Elton John,2022
+Lavender Haze,Taylor Swift,2022
+Bejeweled,Taylor Swift,2022
+Karma,Taylor Swift,2022
+Love Story (Taylor's Version),Taylor Swift,2021
+All Too Well (Taylor's Version),Taylor Swift,2021
+cardigan,Taylor Swift,2020
+august,Taylor Swift,2020
+willow,Taylor Swift,2020
+Fortnight,Taylor Swift,2024
+Down Bad,Taylor Swift,2024
+Is It Over Now?,Taylor Swift,2023
+Love Story,Taylor Swift,2008
+You Belong With Me,Taylor Swift,2008
+Bad Blood,Taylor Swift,2015
+Look What You Made Me Do,Taylor Swift,2017
+ME!,Taylor Swift,2019
+Midnight Sky,Miley Cyrus,2020
+Party in the U.S.A.,Miley Cyrus,2009
+Cuff It,Beyoncé,2022
+TEXAS HOLD 'EM,Beyoncé,2024
+Boy's a liar Pt. 2,PinkPantheress,2023
+Munch (Feelin' U),Ice Spice,2022
+Creepin',Metro Boomin,2022
+Rich Flex,Drake,2022
+Super Freaky Girl,Nicki Minaj,2022
+Super Bass,Nicki Minaj,2010
+Starships,Nicki Minaj,2012
+Anaconda,Nicki Minaj,2014
+Barbie World,Nicki Minaj,2023
+What Was I Made For?,Billie Eilish,2023
+BIRDS OF A FEATHER,Billie Eilish,2024
+LUNCH,Billie Eilish,2024
+WILDFLOWER,Billie Eilish,2024
+ocean eyes,Billie Eilish,2016
+Happier Than Ever,Billie Eilish,2021
+Therefore I Am,Billie Eilish,2020
+Taste,Sabrina Carpenter,2024
+Nonsense,Sabrina Carpenter,2022
+Feather,Sabrina Carpenter,2023
+Manchild,Sabrina Carpenter,2025
+"Good Luck, Babe!",Chappell Roan,2024
+Pink Pony Club,Chappell Roan,2020
+HOT TO GO!,Chappell Roan,2023
+Casual,Chappell Roan,2024
+Apple,Charli xcx,2024
+360,Charli xcx,2024
+Speed Drive,Charli xcx,2023
+That's So True,Gracie Abrams,2024
+Abracadabra,Lady Gaga,2025
+APT.,ROSÉ,2024
+Anxiety,Doechii,2024
+Water,Tyla,2023
+Something in the Orange,Zach Bryan,2022
+Last Night,Morgan Wallen,2023
+Fast Car,Luke Combs,2023
+Beautiful Crazy,Luke Combs,2018
+Stick Season,Noah Kahan,2022
+End of Beginning,Djo,2022
+Good as Hell,Lizzo,2016
+First Class,Jack Harlow,2022
+WHAT'S POPPIN,Jack Harlow,2020
+Big Energy,Latto,2021
+Luther,Kendrick Lamar,2025
+HUMBLE.,Kendrick Lamar,2017
+All The Stars,Kendrick Lamar,2018
+Like That,Future,2024
+SICKO MODE,Travis Scott,2018
+goosebumps,Travis Scott,2016
+FE!N,Travis Scott,2023
+Circles,Post Malone,2019
+rockstar,Post Malone,2017
+Better Now,Post Malone,2018
+I Had Some Help,Post Malone,2024
+Saturn,SZA,2024
+Greedy,Tate McRae,2023
+exes,Tate McRae,2023
+"thank u, next",Ariana Grande,2018
+7 rings,Ariana Grande,2019
+Into You,Ariana Grande,2016
+no tears left to cry,Ariana Grande,2018
+"yes, and?",Ariana Grande,2024
+we can't be friends (wait for your love),Ariana Grande,2024
+Photograph,Ed Sheeran,2014
+Castle on the Hill,Ed Sheeran,2017
+Galway Girl,Ed Sheeran,2017
+Sing,Ed Sheeran,2014
+24K Magic,Bruno Mars,2016
+That's What I Like,Bruno Mars,2016
+Just the Way You Are,Bruno Mars,2010
+Grenade,Bruno Mars,2010
+The Lazy Song,Bruno Mars,2010
+Treasure,Bruno Mars,2013
+Pumped Up Kicks,Foster The People,2010
+Stolen Dance,Milky Chance,2013
+Shake It Out,Florence + The Machine,2011
+Dog Days Are Over,Florence + The Machine,2008
+Skinny Love,Bon Iver,2008
+Home,Edward Sharpe & The Magnetic Zeros,2009
+"Hey, Brother",Avicii,2013
+Levels,Avicii,2011
+Don't You Worry Child,Swedish House Mafia,2012
+Clarity,Zedd,2012
+Animals,Martin Garrix,2013
+Something Just Like This,The Chainsmokers,2017
+Don't Let Me Down,The Chainsmokers,2016
+Faded,Alan Walker,2015
+Sugar,Maroon 5,2014
+Moves Like Jagger,Maroon 5,2011
+Memories,Maroon 5,2019
+Payphone,Maroon 5,2012
+What Makes You Beautiful,One Direction,2011
+Story of My Life,One Direction,2013
+Drag Me Down,One Direction,2015
+Best Song Ever,One Direction,2013
+Night Changes,One Direction,2014
+Shout Out to My Ex,Little Mix,2016
+Black Magic,Little Mix,2015
+Touch,Little Mix,2015
+She Looks So Perfect,5 Seconds of Summer,2014
+Baby,Justin Bieber,2010
+What Do You Mean?,Justin Bieber,2015
+Sorry,Justin Bieber,2015
+Come & Get It,Selena Gomez,2013
+Lose You To Love Me,Selena Gomez,2019
+Stitches,Shawn Mendes,2015
+Treat You Better,Shawn Mendes,2016
+In My Blood,Shawn Mendes,2018
+Attention,Charlie Puth,2017
+We Don't Talk Anymore,Charlie Puth,2016
+See You Again,Wiz Khalifa,2015
+One Call Away,Charlie Puth,2015
+All About That Bass,Meghan Trainor,2014
+I'm Not The Only One,Sam Smith,2014
+King,Years & Years,2015
+Rather Be,Clean Bandit,2014
+Rockabye,Clean Bandit,2016
+Hold My Hand,Jess Glynne,2015
+Don't Be So Hard on Yourself,Jess Glynne,2015
+Human,Rag'n'Bone Man,2016
+Shut Up,Stormzy,2015
+Vossi Bop,Stormzy,2019
+Big for Your Boots,Stormzy,2017
+Starlight,Dave,2022
+Sprinter,Dave,2023
+Doja,Central Cee,2022
+Before You Go,Lewis Capaldi,2019
+Forget Me,Lewis Capaldi,2022
+Bruises,Lewis Capaldi,2017
+Centuries,Fall Out Boy,2014
+"Sugar, We're Goin Down",Fall Out Boy,2005
+High Hopes,Panic! At The Disco,2018
+I Write Sins Not Tragedies,Panic! At The Disco,2005
+Stressed Out,twenty one pilots,2015
+Ride,twenty one pilots,2015
+Heathens,twenty one pilots,2016
+Misery Business,Paramore,2007
+Still Into You,Paramore,2013
+Ain't It Fun,Paramore,2013
+Welcome to the Black Parade,My Chemical Romance,2006
+Clint Eastwood,Gorillaz,2001
+Green Light,Lorde,2017
+Without Me,Halsey,2018
+Location,Khalid,2016
+Young Dumb & Broke,Khalid,2017
+Better,Khalid,2018
+XO TOUR Llif3,Lil Uzi Vert,2017
+Bodak Yellow,Cardi B,2017
+I Like It,Cardi B,2018
+WAP,Cardi B,2020
+Savage,Megan Thee Stallion,2020
+Hot Girl Summer,Megan Thee Stallion,2019
+SAD!,XXXTENTACION,2018
+Hotline Bling,Drake,2015
+"Hold On, We're Going Home",Drake,2013
+In My Feelings,Drake,2018
+Passionfruit,Drake,2017
+Started From the Bottom,Drake,2013
+Nice For What,Drake,2018
+DÁKITI,Bad Bunny,2020
+Me Porto Bonito,Bad Bunny,2022
+Tití Me Preguntó,Bad Bunny,2022
+Callaita,Bad Bunny,2019
+Moscow Mule,Bad Bunny,2022
+PROVENZA,KAROL G,2022
+Bichota,KAROL G,2020
+Mi Gente,J Balvin,2017
+Gasolina,Daddy Yankee,2004
+Con Calma,Daddy Yankee,2019
+Waka Waka (This Time for Africa),Shakira,2010
+"Whenever, Wherever",Shakira,2001
+Taki Taki,DJ Snake,2018
+Telepatía,Kali Uchis,2020
+Bad Habit,Steve Lacy,2022
+How Far I'll Go,Auli'i Cravalho,2016
+Let It Go,Idina Menzel,2013
+Into the Unknown,Idina Menzel,2019
+I'm Just Ken,Ryan Gosling,2023
+Golden Hour,JVKE,2022
+Sunroof,Nicky Youre,2021
+Heather,Conan Gray,2020
+Ceilings,Lizzy McAlpine,2022
+Daylight,David Kushner,2023
+Cupid - Twin Ver.,FIFTY FIFTY,2023
+Lil Boo Thang,Paul Russell,2023
+I Like the Way You Kiss Me,Artemas,2024
+Sailor Song,Gigi Perez,2024
+Ordinary,Alex Warren,2025
+Messy,Lola Young,2024
+Golden,HUNTR/X,2025
+Soda Pop,Saja Boys,2025
+Your Idol,Saja Boys,2025
+Love Me Not,Ravyn Lenae,2024
+# --- More classic 80s and 90s ---
+Hungry Like the Wolf,Duran Duran,1982
+Rio,Duran Duran,1982
+Ordinary World,Duran Duran,1993
+Girls on Film,Duran Duran,1981
+The Reflex,Duran Duran,1984
+Don't You Want Me,The Human League,1981
+Tainted Love,Soft Cell,1981
+Sweet Dreams (Are Made of This),Eurythmics,1983
+Here Comes the Rain Again,Eurythmics,1983
+Love Is a Stranger,Eurythmics,1982
+Africa,Toto,1982
+Don't Stop Believin',Journey,1981
+Open Arms,Journey,1981
+Separate Ways (Worlds Apart),Journey,1983
+Any Way You Want It,Journey,1980
+I Love Rock 'N Roll,Joan Jett & the Blackhearts,1981
+Bad Reputation,Joan Jett & the Blackhearts,1981
+Rock You Like a Hurricane,Scorpions,1984
+Wind of Change,Scorpions,1990
+Still Loving You,Scorpions,1984
+Round and Round,Ratt,1984
+Photograph,Def Leppard,1983
+Love Bites,Def Leppard,1987
+Hysteria,Def Leppard,1987
+Bad Medicine,Bon Jovi,1988
+Bed of Roses,Bon Jovi,1992
+Always,Bon Jovi,1994
+Wanted Dead or Alive,Bon Jovi,1986
+I'll Be There for You,Bon Jovi,1988
+November Rain,Guns N' Roses,1991
+Don't Cry,Guns N' Roses,1991
+Patience,Guns N' Roses,1988
+Sweet Child O' Mine,Guns N' Roses,1987
+Nothing Else Matters,Metallica,1991
+Enter Sandman,Metallica,1991
+One,Metallica,1988
+Sad but True,Metallica,1991
+Poison,Alice Cooper,1989
+Cherry Pie,Warrant,1990
+Home Sweet Home,Mötley Crüe,1985
+"Girls, Girls, Girls",Mötley Crüe,1987
+Kickstart My Heart,Mötley Crüe,1989
+Dr. Feelgood,Mötley Crüe,1989
+Every Rose Has Its Thorn,Poison,1988
+Talk Dirty to Me,Poison,1986
+I Wanna Rock,Twisted Sister,1984
+We're Not Gonna Take It,Twisted Sister,1984
+Down Under,Men at Work,1981
+Who Can It Be Now?,Men at Work,1981
+Hold Me Now,Thompson Twins,1983
+Dancing with Myself,Billy Idol,1980
+White Wedding,Billy Idol,1982
+Rebel Yell,Billy Idol,1983
+Eyes Without a Face,Billy Idol,1984
+Mony Mony,Billy Idol,1987
+I Want to Know What Love Is,Foreigner,1984
+Waiting for a Girl Like You,Foreigner,1981
+Juke Box Hero,Foreigner,1981
+Don't Stand So Close to Me,The Police,1980
+Every Little Thing She Does Is Magic,The Police,1981
+King of Pain,The Police,1983
+Synchronicity II,The Police,1983
+I'm Still Standing,Elton John,1983
+Sacrifice,Elton John,1989
+Can You Feel the Love Tonight,Elton John,1994
+Circle of Life,Elton John,1994
+Candle in the Wind 1997,Elton John,1997
+Believe,Cher,1998
+If I Could Turn Back Time,Cher,1989
+Total Eclipse of the Heart,Bonnie Tyler,1983
+Holding Out for a Hero,Bonnie Tyler,1984
+Words,F.R. David,1982
+You Spin Me Round (Like a Record),Dead Or Alive,1984
+Never Gonna Give You Up,Rick Astley,1987
+Together Forever,Rick Astley,1988
+Whenever You Need Somebody,Rick Astley,1987
+I Just Called to Say I Love You,Stevie Wonder,1984
+Ebony and Ivory,Paul McCartney,1982
+Say Say Say,Paul McCartney,1983
+Jump (For My Love),The Pointer Sisters,1984
+I'm So Excited,The Pointer Sisters,1982
+Neutron Dance,The Pointer Sisters,1983
+Maneater,Hall & Oates,1982
+Out of Touch,Hall & Oates,1984
+Private Eyes,Hall & Oates,1981
+You Make My Dreams,Hall & Oates,1980
+Kiss on My List,Hall & Oates,1980
+I Can't Go for That (No Can Do),Hall & Oates,1981
+Let's Hear It for the Boy,Deniece Williams,1984
+Lady in Red,Chris de Burgh,1986
+Hello,Lionel Richie,1984
+All Night Long (All Night),Lionel Richie,1983
+Dancing on the Ceiling,Lionel Richie,1986
+"Say You, Say Me",Lionel Richie,1985
+Waiting for a Star to Fall,Boy Meets Girl,1988
+Pump Up the Jam,Technotronic,1989
+Ice Ice Baby,Vanilla Ice,1990
+Wild Thing,Tone Loc,1988
+Funky Cold Medina,Tone Loc,1989
+Bust a Move,Young MC,1989
+Parents Just Don't Understand,DJ Jazzy Jeff & The Fresh Prince,1988
+Summertime,DJ Jazzy Jeff & The Fresh Prince,1991
+Fight the Power,Public Enemy,1989
+Walk This Way,Run–D.M.C.,1986
+It's Tricky,Run–D.M.C.,1986
+The Message,Grandmaster Flash & The Furious Five,1982
+Push It,Salt-N-Pepa,1987
+Whatta Man,Salt-N-Pepa,1993
+Shoop,Salt-N-Pepa,1993
+Gettin' Jiggy wit It,Will Smith,1997
+Men in Black,Will Smith,1997
+Miami,Will Smith,1998
+Wild Wild West,Will Smith,1999
+Whoomp! (There It Is),Tag Team,1993
+Rump Shaker,Wreckx-N-Effect,1992
+Baby Got Back,Sir Mix-A-Lot,1992
+Mo Money Mo Problems,The Notorious B.I.G.,1997
+Hypnotize,The Notorious B.I.G.,1997
+Hit 'Em Up,2Pac,1996
+Changes,2Pac,1998
+Ain't No Fun,Snoop Dogg,1993
+Nuthin' but a 'G' Thang,Dr. Dre,1992
+Still D.R.E.,Dr. Dre,1999
+Forgot About Dre,Dr. Dre,1999
+Rosa Parks,Outkast,1998
+Ghetto Superstar,Pras Michel,1998
+No Diggity,Blackstreet,1996
+Return of the Mack,Mark Morrison,1996
+Jump,Kris Kross,1992
+Hip Hop Hooray,Naughty by Nature,1993
+O.P.P.,Naughty by Nature,1991
+Poison,Bell Biv DeVoe,1990
+End of the Road,Boyz II Men,1992
+I'll Make Love to You,Boyz II Men,1994
+On Bended Knee,Boyz II Men,1994
+One Sweet Day,Mariah Carey,1995
+Fantasy,Mariah Carey,1995
+Hero,Mariah Carey,1993
+Vision of Love,Mariah Carey,1990
+Dreamlover,Mariah Carey,1993
+Emotions,Mariah Carey,1991
+Always Be My Baby,Mariah Carey,1996
+Honey,Mariah Carey,1997
+Because You Loved Me,Celine Dion,1996
+It's All Coming Back to Me Now,Celine Dion,1996
+The Power of Love,Celine Dion,1993
+Think Twice,Celine Dion,1994
+All by Myself,Celine Dion,1996
+I'm Your Angel,R. Kelly & Celine Dion,1998
+I Believe I Can Fly,R. Kelly,1996
+You Are Not Alone,Michael Jackson,1995
+Black or White,Michael Jackson,1991
+Remember the Time,Michael Jackson,1992
+Heal the World,Michael Jackson,1991
+They Don't Care About Us,Michael Jackson,1995
+Scream,Michael Jackson,1995
+Earth Song,Michael Jackson,1995
+Wanna Be Startin' Somethin',Michael Jackson,1982
+The Way You Make Me Feel,Michael Jackson,1987
+Dirty Diana,Michael Jackson,1987
+P.Y.T. (Pretty Young Thing),Michael Jackson,1982
+Human Nature,Michael Jackson,1982
+Gonna Make You Sweat (Everybody Dance Now),C+C Music Factory,1990
+Everybody Dance Now,C+C Music Factory,1990
+Vogue,Madonna,1990
+Ray of Light,Madonna,1998
+Frozen,Madonna,1998
+Open Your Heart,Madonna,1986
+Borderline,Madonna,1984
+Lucky Star,Madonna,1983
+Express Yourself,Madonna,1989
+Live to Tell,Madonna,1986
+Crazy for You,Madonna,1985
+True Blue,Madonna,1986
+Take a Bow,Madonna,1994
+Like a Virgin,Madonna,1984
+Torn,Natalie Imbruglia,1997
+Truly Madly Deeply,Savage Garden,1997
+I Want You,Savage Garden,1997
+I Knew I Loved You,Savage Garden,1999
+Wannabe,Spice Girls,1996
+2 Become 1,Spice Girls,1996
+Viva Forever,Spice Girls,1997
+Goodbye,Spice Girls,1998
+Say You'll Be There,Spice Girls,1996
+Mama,Spice Girls,1997
+Where Do Broken Hearts Go,Whitney Houston,1988
+Greatest Love of All,Whitney Houston,1985
+I'm Every Woman,Whitney Houston,1992
+It's Not Right but It's Okay,Whitney Houston,1998
+My Love Is Your Love,Whitney Houston,1998
+Saving All My Love for You,Whitney Houston,1985
+So Emotional,Whitney Houston,1987
+Didn't We Almost Have It All,Whitney Houston,1987
+Wind Beneath My Wings,Bette Midler,1988
+From a Distance,Bette Midler,1990
+(I've Had) The Time of My Life,Bill Medley,1987
+Hungry Eyes,Eric Carmen,1987
+Footloose,Kenny Loggins,1984
+Take My Breath Away,Berlin,1986
+Danger Zone,Kenny Loggins,1986
+The Power of Love,Huey Lewis & The News,1985
+Back in Time,Huey Lewis & The News,1985
+Hip to Be Square,Huey Lewis & The News,1986
+Stuck with You,Huey Lewis & The News,1986
+I Want a New Drug,Huey Lewis & The News,1984
+Heart and Soul,Huey Lewis & The News,1983
+Sussudio,Phil Collins,1985
+Easy Lover,Philip Bailey,1984
+One More Night,Phil Collins,1985
+You Can't Hurry Love,Phil Collins,1982
+Two Hearts,Phil Collins,1988
+Take Me Home,Phil Collins,1985
+Land of Confusion,Genesis,1986
+"Tonight, Tonight, Tonight",Genesis,1986
+That's All,Genesis,1983
+Mama,Genesis,1983
+Throwing It All Away,Genesis,1986
+Owner of a Lonely Heart,Yes,1983
+Money for Nothing,Dire Straits,1985
+Brothers in Arms,Dire Straits,1985
+So Far Away,Dire Straits,1985
+Romeo and Juliet,Dire Straits,1980
+Tunnel of Love,Dire Straits,1980
+Private Dancer,Tina Turner,1984
+What's Love Got to Do with It,Tina Turner,1984
+The Best,Tina Turner,1989
+We Don't Need Another Hero (Thunderdome),Tina Turner,1985
+Simply the Best,Tina Turner,1991
+GoldenEye,Tina Turner,1995
+Steamy Windows,Tina Turner,1989
+Typical Male,Tina Turner,1986
+Better Be Good to Me,Tina Turner,1984
+Life Is a Highway,Tom Cochrane,1991
+Mad About You,Belinda Carlisle,1986
+Circle in the Sand,Belinda Carlisle,1987
+Leave a Light On,Belinda Carlisle,1989
+We Got the Beat,The Go-Go's,1981
+Our Lips Are Sealed,The Go-Go's,1981
+Vacation,The Go-Go's,1982
+Head over Heels,The Go-Go's,1984
+I Ran (So Far Away),A Flock of Seagulls,1982
+Somebody's Watching Me,Rockwell,1984
+Safety Dance,Men Without Hats,1982
+99 Luftballons,Nena,1983
+99 Red Balloons,Nena,1984
+Rock Me Amadeus,Falco,1985
+Take On Me,a-ha,1985
+The Sun Always Shines on TV,a-ha,1985
+Hunting High and Low,a-ha,1985
+Cry Wolf,a-ha,1986
+Stay,Shakespears Sister,1992
+Walking on Sunshine,Katrina & The Waves,1985
+Love Shack,The B-52's,1989
+Roam,The B-52's,1989
+"Don't Worry, Be Happy",Bobby McFerrin,1988
+Kokomo,The Beach Boys,1988
+Cum on Feel the Noize,Quiet Riot,1983
+Dude (Looks Like a Lady),Aerosmith,1987
+Love in an Elevator,Aerosmith,1989
+Janie's Got a Gun,Aerosmith,1989
+Cryin',Aerosmith,1993
+Crazy,Aerosmith,1993
+Amazing,Aerosmith,1993
+Livin' on the Edge,Aerosmith,1993
+I Don't Want to Miss a Thing,Aerosmith,1998
+Pink,Aerosmith,1997
+Wild Wild Life,Talking Heads,1986
+Once in a Lifetime,Talking Heads,1980
+Burning Down the House,Talking Heads,1983
+Road to Nowhere,Talking Heads,1985
+The Tide Is High,Blondie,1980
+Rapture,Blondie,1981
+I Think We're Alone Now,Tiffany,1987
+Could've Been,Tiffany,1987
+Venus,Bananarama,1986
+Cruel Summer,Bananarama,1983
+Love in the First Degree,Bananarama,1987
+I Heard a Rumour,Bananarama,1987
+Robert De Niro's Waiting,Bananarama,1984
+Mickey,Toni Basil,1981
+Whip It,Devo,1980
+Oh Yeah,Yello,1985
+The Look of Love,ABC,1982
+Poison Arrow,ABC,1982
+When Smokey Sings,ABC,1987
+Love My Way,The Psychedelic Furs,1982
+Pretty in Pink,The Psychedelic Furs,1981
+The Whole of the Moon,The Waterboys,1985
+Come On Eileen,Dexys Midnight Runners,1982
+Geno,Dexys Midnight Runners,1980
+Don't You (Forget About Me),Simple Minds,1985
+Alive and Kicking,Simple Minds,1985
+Belfast Child,Simple Minds,1989
+Promised You a Miracle,Simple Minds,1982
+Sanctify Yourself,Simple Minds,1986
+Waterfront,Simple Minds,1983
+Hold On Tight,Electric Light Orchestra,1981
+Xanadu,Olivia Newton-John,1980
+Physical,Olivia Newton-John,1981
+Hungry Heart,Bruce Springsteen,1980
+Dancing in the Dark,Bruce Springsteen,1984
+Glory Days,Bruce Springsteen,1984
+Born in the U.S.A.,Bruce Springsteen,1984
+I'm on Fire,Bruce Springsteen,1984
+Streets of Philadelphia,Bruce Springsteen,1993
+The River,Bruce Springsteen,1980
+Pink Houses,John Mellencamp,1983
+Jack & Diane,John Mellencamp,1982
+Hurts So Good,John Mellencamp,1982
+Small Town,John Mellencamp,1985
+Authority Song,John Mellencamp,1983
+R.O.C.K. in the U.S.A.,John Mellencamp,1986
+Cherry Bomb,John Mellencamp,1987
+Paper in Fire,John Mellencamp,1987
+Rain on the Scarecrow,John Mellencamp,1985
+Wild Night,John Mellencamp,1994
+Talking in Your Sleep,The Romantics,1983
+867-5309/Jenny,Tommy Tutone,1981
+Mr. Jones,Counting Crows,1993
+Round Here,Counting Crows,1993
+A Long December,Counting Crows,1996
+Hold On,Wilson Phillips,1990
+Release Me,Wilson Phillips,1990
+You're in Love,Wilson Phillips,1991
+Impulsive,Wilson Phillips,1990
+Seventeen Going Under,Sam Fender,2021
+Rein Me In,Sam Fender,2025
+# --- Most-streamed songs of all time (from Kworb, years filled in from Spotify) ---
+Blinding Lights,The Weeknd,
+Shape of You,Ed Sheeran,
+Sweater Weather,The Neighbourhood,
+Starboy,The Weeknd,
+As It Was,Harry Styles,
+One Dance,Drake,
+Sunflower,Post Malone,
+Someone You Loved,Lewis Capaldi,
+Perfect,Ed Sheeran,
+Die With A Smile,Lady Gaga,
+I Wanna Be Yours,Arctic Monkeys,
+STAY,The Kid LAROI,
+BIRDS OF A FEATHER,Billie Eilish,
+Yellow,Coldplay,
+The Night We Met,Lord Huron,
+Riptide,Vance Joy,
+Believer,Imagine Dragons,
+Heat Waves,Glass Animals,
+Closer,The Chainsmokers,
+lovely,Billie Eilish,
+Every Breath You Take,The Police,
+Iris,The Goo Goo Dolls,
+Something Just Like This,The Chainsmokers,
+Another Love,Tom Odell,
+Counting Stars,OneRepublic,
+Say You Won't Let Go,James Arthur,
+Take Me To Church,Hozier,
+Mr. Brightside,The Killers,
+Locked Out of Heaven,Bruno Mars,
+Viva La Vida,Coldplay,
+Photograph,Ed Sheeran,
+Can't Hold Us,Macklemore,
+Just the Way You Are,Bruno Mars,
+Dance Monkey,Tones And I,
+Cruel Summer,Taylor Swift,
+Die For You,The Weeknd,
+That's What I Like,Bruno Mars,
+In the End,Linkin Park,
+rockstar,Post Malone,
+Señorita,Shawn Mendes,
+Watermelon Sugar,Harry Styles,
+Love Yourself,Justin Bieber,
+Billie Jean,Michael Jackson,
+When I Was Your Man,Bruno Mars,
+Don’t Start Now,Dua Lipa,
+Circles,Post Malone,
+Bohemian Rhapsody,Queen,
+Let Me Love You,DJ Snake,
+Without Me,Eminem,
+Treat You Better,Shawn Mendes,
+Wake Me Up,Avicii,
+Creep,Radiohead,
+Thinking out Loud,Ed Sheeran,
+goosebumps,Travis Scott,
+All The Stars,Kendrick Lamar,
+Beautiful Things,Benson Boone,
+Espresso,Sabrina Carpenter,
+All Of Me,John Legend,
+Do I Wanna Know?,Arctic Monkeys,
+Stressed Out,Twenty One Pilots,
+God's Plan,Drake,
+The Hills,The Weeknd,
+Wonderwall,Oasis,
+See You Again,"Tyler, The Creator",
+Shallow,Lady Gaga,
+Demons,Imagine Dragons,
+Smells Like Teen Spirit,Nirvana,
+Unforgettable,French Montana,
+505,Arctic Monkeys,
+Thunder,Imagine Dragons,
+Lucid Dreams,Juice WRLD,
+Seven,Jung Kook,
+Sorry,Justin Bieber,
+Clean Baby Sleep White Noise (Loopable),Dream Supplier,
+End of Beginning,Djo,
+No Role Modelz,J. Cole,
+There's Nothing Holdin' Me Back,Shawn Mendes,
+Lose Yourself,Eminem,
+The Scientist,Coldplay,
+Don't Stop Believin',Journey,
+Dreams,Fleetwood Mac,
+Flowers,Miley Cyrus,
+drivers license,Olivia Rodrigo,
+HUMBLE.,Kendrick Lamar,
+Take on Me,a-ha,
+Numb,Linkin Park,
+One Of The Girls,The Weeknd,
+bad guy,Billie Eilish,
+Sweet Child O' Mine,Guns N' Roses,
+7 rings,Ariana Grande,
+Kill Bill,SZA,
+Let Her Go,Passenger,
+Save Your Tears,The Weeknd,
+Payphone,Maroon 5,
+Cold Heart,Elton John,
+Uptown Funk,Mark Ronson,
+Lean On,Major Lazer,
+Africa,TOTO,
+We Don't Talk Anymore,Charlie Puth,
+One Kiss,Calvin Harris,
+Don't Stop Me Now,Queen,
+Somewhere Only We Know,Keane,
+Night Changes,One Direction,
+Everybody Wants To Rule The World,Tears For Fears,
+LA CANCIÓN,J Balvin,
+Hips Don't Lie,Shakira,
+Someone Like You,Adele,
+We Found Love,Calvin Harris,
+good 4 u,Olivia Rodrigo,
+Lose Control,Teddy Swims,
+Happier,Marshmello,
+APT.,ROSÉ,
+Gangsta's Paradise,Coolio,
+Lush Life,Zara Larsson,
+Levitating,Dua Lipa,
+SICKO MODE,Travis Scott,
+Attention,Charlie Puth,
+Me Rehúso,Danny Ocean,
+All I Want for Christmas Is You,Mariah Carey,
+The Less I Know The Better,Tame Impala,
+Apocalypse,Cigarettes After Sex,
+Stitches,Shawn Mendes,
+Blank Space,Taylor Swift,
+Somebody That I Used To Know,Gotye,
+7 Years,Lukas Graham,
+Pumped Up Kicks,Foster The People,
+New Rules,Dua Lipa,
+Feel Good Inc,Gorillaz,
+Mockingbird,Eminem,
+I'm Not The Only One,Sam Smith,
+Have You Ever Seen The Rain,Creedence Clearwater Revival,
+Without Me,Halsey,
+Till I Collapse,Eminem,
+XO Tour Llif3,Lil Uzi Vert,
+Too Good At Goodbyes,Sam Smith,
+Stay With Me,Sam Smith,
+The Real Slim Shady,Eminem,
+Easy On Me,Adele,
+DÁKITI,Bad Bunny,
+Who,Jimin,
+I'm Yours,Jason Mraz,
+Havana,Camila Cabello,
+Sign of the Times,Harry Styles,
+when the party's over,Billie Eilish,
+SAD!,XXXTENTACION,
+Memories,Maroon 5,
+Another One Bites The Dust,Queen,
+See You Again,Wiz Khalifa,
+La Bachata,Manuel Turizo,
+Maps,Maroon 5,
+The Nights,Avicii,
+Call Out My Name,The Weeknd,
+I Took A Pill In Ibiza,Mike Posner,
+Moonlight,XXXTENTACION,
+Summertime Sadness,Lana Del Rey,
+A Sky Full of Stars,Coldplay,
+I’m Good (Blue),David Guetta,
+Don't Let Me Down,The Chainsmokers,
+Rolling in the Deep,Adele,
+Kiss Me More,Doja Cat,
+Shut Up and Dance,WALK THE MOON,
+Faded,Alan Walker,
+I Love You So,The Walters,
+Jocelyn Flores,XXXTENTACION,
+deja vu,Olivia Rodrigo,
+Beauty And A Beat,Justin Bieber,
+traitor,Olivia Rodrigo,
+Why'd You Only Call Me When You're High?,Arctic Monkeys,
+The Box,Roddy Ricch,
+Titanium,David Guetta,
+Umbrella,Rihanna,
+Before You Go,Lewis Capaldi,
+Highway to Hell,AC/DC,
+Set Fire to the Rain,Adele,
+September,"Earth, Wind & Fire",
+Danza Kuduro,Lucenzo,
+Dandelions,Ruth B.,
+Livin' On A Prayer,Bon Jovi,
+Passionfruit,Drake,
+Heather,Conan Gray,
+Thunderstruck,AC/DC,
+back to friends,sombr,
+Tití Me Preguntó,Bad Bunny,
+a thousand years,Christina Perri,
+Sugar,Maroon 5,
+This Is What You Came For,Calvin Harris,
+Love The Way You Lie,Eminem,
+I Like Me Better,Lauv,
+Ghost,Justin Bieber,
+Ride,Twenty One Pilots,
+I Ain't Worried,OneRepublic,
+Last Christmas,Wham!,
+Radioactive,Imagine Dragons,
+Congratulations,Post Malone,
+Save Your Tears (Remix),The Weeknd,
+Hotel California,Eagles,
+greedy,Tate McRae,
+Poker Face,Lady Gaga,
+Chandelier,Sia,
+Love On The Brain,Rihanna,
+WILDFLOWER,Billie Eilish,
+Beggin',Måneskin,
+Money Trees,Kendrick Lamar,
+HIGHEST IN THE ROOM,Travis Scott,
+Money Trees,Black Hippy,
+Dynamite,BTS,
+Sure Thing,Miguel,
+Sailor Song,Gigi Perez,
+INDUSTRY BABY,Lil Nas X,
+Give Me Everything,Pitbull,
+"thank u, next",Ariana Grande,
+Heathens,Twenty One Pilots,
+Young And Beautiful,Lana Del Rey,
+ocean eyes,Billie Eilish,
+Me Porto Bonito,Bad Bunny,
+Sex on Fire,Kings of Leon,
+Party In The U.S.A.,Miley Cyrus,
+I Feel It Coming,The Weeknd,
+I Gotta Feeling,Black Eyed Peas,
+Moves Like Jagger,Maroon 5,
+"Good Luck, Babe!",Chappell Roan,
+Cheerleader (Felix Jaehn Remix),OMI,
+Pink + White,Frank Ocean,
+Ordinary,Alex Warren,
+Better Now,Post Malone,
+Seven Nation Army,The White Stripes,
+Dusk Till Dawn,ZAYN,
+Sparks,Coldplay,
+Talking to the Moon,Bruno Mars,
+Back In Black,AC/DC,
+Rude,MAGIC!,
+Under Pressure,Queen,
+Timber,Pitbull,
+Best Part,Daniel Caesar,
+Enter Sandman,Metallica,
+Bring Me To Life,Evanescence,
+Woman,Doja Cat,
+Can't Feel My Face,The Weeknd,
+DtMF,Bad Bunny,
+In Da Club,50 Cent,
+Let Me Down Slowly,Alec Benjamin,
+Earned It (Fifty Shades Of Grey),The Weeknd,
+One Last Time,Ariana Grande,
+Beat It,Michael Jackson,
+Daddy Issues,The Neighbourhood,
+Summer,Calvin Harris,
+What Do You Mean?,Justin Bieber,
+I Don't Care,Ed Sheeran,
+Fix You,Coldplay,
+Just Give Me a Reason,P!nk,
+She Will Be Loved,Maroon 5,
+Bad Habits,Ed Sheeran,
+Despacito,Luis Fonsi,
+Come As You Are,Nirvana,
+Gata Only,FloyyMenor,
+I Want It That Way,Backstreet Boys,
+I Don’t Wanna Live Forever (Fifty Shades Darker),ZAYN,
+Into You,Ariana Grande,
+Youngblood,5 Seconds of Summer,
+Cheap Thrills,Sia,
+Be Alright,Dean Lewis,
+Mood,24kGoldn,
+All Girls Are The Same,Juice WRLD,
+Losing My Religion,R.E.M.,
+Call Me Maybe,Carly Rae Jepsen,
+Yeah!,USHER,
+MONTERO (Call Me By Your Name),Lil Nas X,
+we can't be friends (wait for your love),Ariana Grande,
+Adore You,Harry Styles,
+Promiscuous,Nelly Furtado,
+Fuck Love,XXXTENTACION,
+Sweet but Psycho,Ava Max,
+Californication,Red Hot Chili Peppers,
+everything i wanted,Billie Eilish,
+Chop Suey!,System Of A Down,
+Too Sweet,Hozier,
+Roses (Imanbek Remix),SAINt JHN,
+Dancing Queen,ABBA,
+"Hey, Soul Sister",Train,
+Dark Red,Steve Lacy,
+Eastside,benny blanco,
+Heartless,Kanye West,
+The One That Got Away,Katy Perry,
+Pompeii,Bastille,
+Shivers,Ed Sheeran,
+"Quevedo: Bzrp Music Sessions, Vol. 52/66",Bizarrap,
+Cake By The Ocean,DNCE,
+Mask Off,Future,
+Young Dumb & Broke,Khalid,
+Lover,Taylor Swift,
+Dark Horse,Katy Perry,
+Animals,Maroon 5,
+Last Friday Night (T.G.I.F.),Katy Perry,
+CAN'T STOP THE FEELING!,Justin Timberlake,
+Snooze,SZA,
+cardigan,Taylor Swift,
+Stolen Dance,Milky Chance,
+Only Girl (In The World),Rihanna,
+Can't Stop,Red Hot Chili Peppers,
+Hall of Fame,The Script,
+Halo,Beyoncé,
+Toxic,Britney Spears,
+Under the Bridge,Red Hot Chili Peppers,
+My Love Mine All Mine,Mitski,
+Redbone,Childish Gambino,
+death bed (coffee for your head),Powfu,
+you broke me first,Tate McRae,
+Grenade,Bruno Mars,
+Stay,Rihanna,
+Unstoppable,Sia,
+Diamonds,Rihanna,
+Time of Our Lives,Pitbull,
+Not Like Us,Kendrick Lamar,
+Hymn for the Weekend,Coldplay,
+Ojitos Lindos,Bad Bunny,
+Enemy,Imagine Dragons,
+Outside,Calvin Harris,
+24K Magic,Bruno Mars,
+Rockabye,Clean Bandit,
+Bad Romance,Lady Gaga,
+Story of My Life,One Direction,
+Anti-Hero,Taylor Swift,
+What Makes You Beautiful,One Direction,
+Ric Flair Drip,Offset,
+Ransom,Lil Tecca,
+Sweet Dreams (Are Made of This),Eurythmics,
+Symphony,Clean Bandit,
+High Hopes,Panic! At The Disco,
+Golden,HUNTR/X,
+Shake It Off,Taylor Swift,
+Safe And Sound,Capital Cities,
+Peaches,Justin Bieber,
+Side To Side,Ariana Grande,
+Please Please Please,Sabrina Carpenter,
+Crazy In Love,Beyoncé,
+Hey Ya!,Outkast,
+Always Remember Us This Way,Lady Gaga,
+Unwritten,Natasha Bedingfield,
+Ain't No Mountain High Enough,Marvin Gaye,
+Fortunate Son,Creedence Clearwater Revival,
+Si Antes Te Hubiera Conocido,KAROL G,
+Needed Me,Rihanna,
+Silence,Marshmello,
+Still D.R.E.,Dr. Dre,
+Don't,Bryson Tiller,
+Hope,XXXTENTACION,
+Paradise,Coldplay,
+Rather Be,Clean Bandit,
+TiK ToK,Kesha,
+Babydoll,Dominic Fike,
+Zombie,The Cranberries,
+BUTTERFLY EFFECT,Travis Scott,
+Flashing Lights,Kanye West,
+Don't Stop The Music,Rihanna,
+Unholy,Sam Smith,
+Calm Down,Rema,
+I Like It,Cardi B,
+LOVE. FEAT. ZACARI.,Kendrick Lamar,
+Stick Season,Noah Kahan,
+Stereo Hearts,Gym Class Heroes,
+That’s So True,Gracie Abrams,
+Just Dance,Lady Gaga,
+Revenge,XXXTENTACION,
+SLOW DANCING IN THE DARK,Joji,
+Romantic Homicide,d4vd,
+Sultans Of Swing,Dire Straits,
+Wow.,Post Malone,
+Style,Taylor Swift,
+Cold Water,Major Lazer,
+The Chain,Fleetwood Mac,
+Godzilla,Eminem,
+Happier Than Ever,Billie Eilish,
+Here Comes The Sun,The Beatles,
+No Lie,Sean Paul,
+Eye of the Tiger,Survivor,
+Under The Influence,Chris Brown,
+No Me Conoce,JHAYCO,
+"Young, Wild & Free (feta. Bruno Mars)",Snoop Dogg,
+Chasing Cars,Snow Patrol,
+Ni**as In Paris,JAŸ-Z,
+S&M,Rihanna,
+Everybody Dies In Their Nightmares,XXXTENTACION,
+Callaita,Bad Bunny,
+Pepas,Farruko,
+How You Remind Me,Nickelback,
+2002,Anne-Marie,
+august,Taylor Swift,
+Falling,Trevor Daniel,
+Stronger,Kanye West,
+Shut up My Moms Calling,Hotel Ugly,
+Lovers Rock,TV Girl,
+Waiting For Love,Avicii,
+This Love,Maroon 5,
+Love Me Like You Do,Ellie Goulding,
+IDGAF,Dua Lipa,
+Everlong,Foo Fighters,
+Girls Like You,Maroon 5,
+Bad Habit,Steve Lacy,
+Here With Me,d4vd,
+Glimpse of Us,Joji,
+Todo De Ti,Rauw Alejandro,
+Bones,Imagine Dragons,
+Daylight,David Kushner,
+Mi Gente,J Balvin,
+Taki Taki,DJ Snake,
+Hello,Adele,
+BAILE INoLVIDABLE,Bad Bunny,
+Leave The Door Open,Bruno Mars,
+Stand By Me,Ben E. King,
+Drip Too Hard,Lil Baby,
+Baby,Justin Bieber,
+How To Save A Life,The Fray,
+Creepin',Metro Boomin,
+Freaks,Surf Curse,
+Scars To Your Beautiful,Alessia Cara,
+we fell in love in october,girl in red,
+Better,Khalid,
+A Bar Song (Tipsy),Shaboozey,
+Happy,Pharrell Williams,
+Running Up That Hill (A Deal With God),Kate Bush,
+I Fall Apart,Post Malone,
+Es un Secreto,Plan B,
+Smack That,Akon,
+PROVENZA,KAROL G,
+The Middle,Zedd,
+PILLOWTALK,ZAYN,
+In the Name of Love,Martin Garrix,
+Feel It Still,Portugal. The Man,
+ROCKSTAR,DaBaby,
+No Scrubs,TLC,
+The Fate of Ophelia,Taylor Swift,
+Empire State Of Mind,JAŸ-Z,
+Hawái,Maluma,
+Ho Hey,The Lumineers,
+Falling Down,Lil Peep,
+positions,Ariana Grande,
+It Ain’t Me,Kygo,
+I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,
+"Paint It, Black",The Rolling Stones,
+Welcome To The Jungle,Guns N' Roses,
+You Shook Me All Night Long,AC/DC,
+Clean White Noise,White Noise Baby Sleep,
+Hotline Bling,Drake,
+It Will Rain,Bruno Mars,
+Summer Of '69,Bryan Adams,
+Trap Queen,Fetty Wap,
+Softcore,The Neighbourhood,
+vampire,Olivia Rodrigo,
+Work,Rihanna,
+telepatía,Kali Uchis,
+Mercy,Shawn Mendes,
+Work From Home,Fifth Harmony,
+Space Song,Beach House,
+Girls Just Want to Have Fun,Cyndi Lauper,
+Girls Just Wanna Have Fun,Cyndi Lauper,
+Back To Black,Amy Winehouse,
+Whatever It Takes,Imagine Dragons,
+Where Are You Now,Lost Frequencies,
+Paranoid,Black Sabbath,
+I'm Still Standing,Elton John,
+Bang Bang,Jessie J,
+Classic,MKTO,
+Nothing Else Matters,Metallica,
+Timeless,The Weeknd,
+Sweet Home Alabama,Lynyrd Skynyrd,
+Low,Flo Rida,
+Dancing With A Stranger,Sam Smith,
+Get You,Daniel Caesar,
+Bitter Sweet Symphony,The Verve,
+Hypnotize,The Notorious B.I.G.,
+In My Mind,Dynoro,
+Good Days,SZA,
+happier,Olivia Rodrigo,
+LUNA,Feid,
+Adventure of a Lifetime,Coldplay,
+Praise The Lord (Da Shine),A$AP Rocky,
+We Are Young,fun.,
+Tusa,KAROL G,
+Marry You,Bruno Mars,
+Let You Down,NF,
+Old Town Road,Lil Nas X,
+I Was Made For Lovin' You,KISS,
+Feel So Close,Calvin Harris,
+Dangerous Woman,Ariana Grande,
+Thinkin Bout You,Frank Ocean,
+Efecto,Bad Bunny,
+Psycho,Post Malone,
+Look At Me!,XXXTENTACION,
+The Reason,Hoobastank,
+Dream On,Aerosmith,
+Con Calma,Daddy Yankee,
+Yonaguni,Bad Bunny,
+Moscow Mule,Bad Bunny,
+When We Were Young,Adele,
+Star Shopping,Lil Peep,
+"Me, Myself & I",G-Eazy,
+Scar Tissue,Red Hot Chili Peppers,
+FRIENDS,Marshmello,
+How Deep Is Your Love,Calvin Harris,
+Ms. Jackson,Outkast,
+Way down We Go,KALEO,
+Mirrors,Justin Timberlake,
+golden hour,JVKE,
+What Was I Made For? [From The Motion Picture Barbie],Billie Eilish,
+Starships,Nicki Minaj,
+FE!N,Travis Scott,
+luther,Kendrick Lamar,
+Careless Whisper,George Michael,
+Ophelia,The Lumineers,
+Thrift Shop,Macklemore & Ryan Lewis,
+Sucker,Jonas Brothers,
+Something in the Orange,Zach Bryan,
+Streets,Doja Cat,
+Your Love,The Outfield,
+Walking On A Dream,Empire Of The Sun,
+You Give Love A Bad Name,Bon Jovi,
+Toxicity,System Of A Down,
+More Than You Know,Axwell /\ Ingrosso,
+Last Resort,Papa Roach,
+We Will Rock You,Queen,
+If I Ain't Got You,Alicia Keys,
+Basket Case,Green Day,
+Rockin' Around The Christmas Tree,Brenda Lee,
+Clocks,Coldplay,
+Until I Found You,Stephen Sanchez,
+Firework,Katy Perry,
+Latch,Disclosure,
+Budapest,George Ezra,
+Wet Dreamz,J. Cole,
+Don’t Blame Me,Taylor Swift,
+All The Small Things,blink-182,
+Otherside,Red Hot Chili Peppers,
+The Color Violet,Tory Lanez,
+My Universe,Coldplay,
+Location,Khalid,
+un x100to,Grupo Frontera,
+i like the way you kiss me,Artemas,
+Castle on the Hill,Ed Sheeran,
+Love Me Not,Ravyn Lenae,
+Sexy Chick,David Guetta,
+Sexy Bitch,David Guetta,
+The Way I Are,Timbaland,
+Roar,Katy Perry,
+Ella Baila Sola,Eslabon Armado,
+favorite crime,Olivia Rodrigo,
+20 Min,Lil Uzi Vert,
+Galway Girl,Ed Sheeran,
+Lost,Frank Ocean,
+Nonsense,Sabrina Carpenter,
+It Was A Good Day,Ice Cube,
+The Man Who Can't Be Moved,The Script,
+ROXANNE,Arizona Zervas,
+Paint The Town Red,Doja Cat,
+Dog Days Are Over,Florence + The Machine,
+no tears left to cry,Ariana Grande,
+Centuries,Fall Out Boy,
+Big Poppa,The Notorious B.I.G.,
+I Had Some Help,Post Malone,
+Arcade,Duncan Laurence,
+Stayin' Alive,Bee Gees,
+Santa Tell Me,Ariana Grande,
+MIA,Bad Bunny,
+Heartbreak Anniversary,GIVĒON,
+Ride It,Regard,
+Natural,Imagine Dragons,
+Love Me Harder,Ariana Grande,
+Those Eyes,New West,
+Memories,David Guetta,
+Stargirl Interlude,The Weeknd,
+Light It Up,Major Lazer,
+Snowman,Sia,
+Love Me,Lil Wayne,
+Tennessee Whiskey,Chris Stapleton,
+Robbery,Juice WRLD,
+Crazy,Gnarls Barkley,
+Sugar,Robin Schulz,
+Rocket Man (I Think It's Going To Be A Long Long Time),Elton John,
+Man I Need,Olivia Dean,
+Falling,Harry Styles,
+Taste,Sabrina Carpenter,
+Taste,Tyga,
+I WANNA BE YOUR SLAVE,Måneskin,
+Moth To A Flame,Swedish House Mafia,
+Hot N Cold,Katy Perry,
+Should I Stay or Should I Go,The Clash,
+Everywhere,Fleetwood Mac,
+Midnight City,M83,
+Meant to Be,Bebe Rexha,
+Gasolina,Daddy Yankee,
+Replay,Iyaz,
+"I Hate U, I Love U",gnash,
+SexyBack,Justin Timberlake,
+Wait a Minute!,WILLOW,
+WAP,Cardi B,
+Don't You Worry Child,Swedish House Mafia,
+NUEVAYoL,Bad Bunny,
+Let Me Love You,Mario,
+Gold Digger,Kanye West,
+What I've Done,Linkin Park,
+Dancing On My Own,Calum Scott,
+Last Night,Morgan Wallen,
+Beautiful People,Ed Sheeran,
+Wolves,Selena Gomez,
+"Sex, Drugs, Etc.",Beach Weather,
+TQG,KAROL G,
+Jingle Bell Rock,Bobby Helms,
+Lemonade,Internet Money,
+Stan,Eminem,
+MIDDLE CHILD,J. Cole,
+Break My Heart,Dua Lipa,
+Could You Be Loved,Bob Marley & The Wailers,
+DJ Got Us Fallin' In Love,USHER,
+I Was Never There,The Weeknd,
+Royals,Lorde,
+With Or Without You,U2,
+I Remember Everything,Zach Bryan,
+Linger,The Cranberries,
+Swim,Chase Atlantic,
+Paris,The Chainsmokers,
+Wannabe,Spice Girls,
+I Want to Know What Love Is,Foreigner,
+The Lazy Song,Bruno Mars,
+1-800-273-8255,Logic,
+Dile,Don Omar,
+Father Stretch My Hands Pt. 1,Kanye West,
+In My Feelings,Drake,
+What's Up?,4 Non Blondes,
+Standing Next to You,Jung Kook,
+Scared to Be Lonely,Martin Garrix,
+In The Stars,Benson Boone,
+Paradise City,Guns N' Roses,
+Desesperados,Rauw Alejandro,
+The Monster,Eminem,
+Blueberry Faygo,Lil Mosey,
+Temperature,Sean Paul,
+Reminder,The Weeknd,
+Complicated,Avril Lavigne,
+Faint,Linkin Park,
+Where Is The Love?,Black Eyed Peas,
+Nice For What,Drake,
+Kiss Me,Sixpence None The Richer,
+Life Is Good,Future,
+changes,XXXTENTACION,
+Diles,Bad Bunny,
+Breakeven,The Script,
+Chantaje,Shakira,
+...Baby One More Time,Britney Spears,
+Need to Know,Doja Cat,
+Video Games,Lana Del Rey,
+MIDDLE OF THE NIGHT,Elley Duhé,
+Uptown Girl,Billy Joel,
+Snow (Hey Oh),Red Hot Chili Peppers,
+Brown Eyed Girl,Van Morrison,
+It Wasn't Me,Shaggy,
+Prayer in C,Lilly Wood and The Prick,
+Don't Look Back in Anger,Oasis,
+Clean Baby Sleep White Noise (Loopable no fade),Dream Supplier,
+Butter,BTS,
+Dynamite,Taio Cruz,
+The House of the Rising Sun,The Animals,
+Lose You To Love Me,Selena Gomez,
+La Curiosidad,Jay Wheeler,
+QLONA,KAROL G,
+SNAP,Rosa Linn,
+Happier,Ed Sheeran,
+No Surprises,Radiohead,
+I Love It,Icona Pop,
+DNA.,Kendrick Lamar,
+Cry,Cigarettes After Sex,
+Roses,The Chainsmokers,
+American Idiot,Green Day,
+MILLION DOLLAR BABY,Tommy Richman,
+Water,Tyla,
+Stuck with U,Ariana Grande,
+Goodbyes,Post Malone,
+Skyfall,Adele,
+Habits (Stay High),Tove Lo,
+Borro Cassette,Maluma,
+Go Your Own Way,Fleetwood Mac,
+Are You With Me,Lost Frequencies,
+Treasure,Bruno Mars,
+Cinnamon Girl,Lana Del Rey,
+Confident,Justin Bieber,
+Intentions,Justin Bieber,
+Piano Man,Billy Joel,
+My Way,Calvin Harris,
+Cigarette Daydreams,Cage The Elephant,
+Hey There Delilah,Plain White T's,
+Locked Away,R. City,
+Three Little Birds,Bob Marley & The Wailers,
+One More Night,Maroon 5,
+Like Crazy,Jimin,
+All I Want,Kodaline,
+You Make My Dreams (Come True),Daryl Hall & John Oates,
+Say So,Doja Cat,
+hot girl bummer,blackbear,
+Take Me Out,Franz Ferdinand,
+Superman,Eminem,
+China,Anuel AA,
+The Spins,Mac Miller,
+I Don't Want to Miss a Thing,Aerosmith,
+November Rain,Guns N' Roses,
+Feels,Calvin Harris,
+Look What You Made Me Do,Taylor Swift,
+"You're Gonna Go Far, Kid",The Offspring,
+Stay,Zedd,
+What Lovers Do,Maroon 5,
+After Hours,The Weeknd,
+Him & I,G-Eazy,
+Body,Loud Luxury,
+Bad Liar,Imagine Dragons,
+California Gurls,Katy Perry,
+R U Mine?,Arctic Monkeys,
+All Star,Smash Mouth,
+LALA,Myke Towers,
+Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers],Daft Punk,
+Little Talks,Of Monsters and Men,
+Je te laisserai des mots,Patrick Watson,
+White Iverson,Post Malone,
+La Bebe,Yng Lvcas,
+Wild Thoughts,DJ Khaled,
+Ain't No Sunshine,Bill Withers,
+Bound 2,Kanye West,
+Down Under,Men At Work,
+I'm the One,DJ Khaled,
+Love You Like A Love Song,Selena Gomez & The Scene,
+Drag Me Down,One Direction,
+Popular,The Weeknd,
+This Girl,Kungs,
+"Hold On, We're Going Home",Drake,
+Angels Like You,Miley Cyrus,
+If the World Was Ending,JP Saxe,
+WAIT FOR U,Future,
+We Are The People,Empire Of The Sun,
+Astronaut In The Ocean,Masked Wolf,
+The Kids Aren't Alright,The Offspring,
+MONEY,LISA,
+It's Beginning to Look a Lot like Christmas,Michael Bublé,
+It’s Beginning to Look a Lot Like Christmas,Michael Bublé,
+Hold the Line,TOTO,
+Electric Love,BØRNS,
+Bruises,Lewis Capaldi,
+Blame,Calvin Harris,
+Let It Go,James Bay,
+The Business,Tiësto,
+i love you,Billie Eilish,
+California Dreamin',The Mamas & The Papas,
+Sunroof,Nicky Youre,
+Work Out,J. Cole,
+Low Life,Future,
+Can't Help Falling in Love,Elvis Presley,
+Kryptonite,3 Doors Down,
+Make You Feel My Love,Adele,
+No Idea,Don Toliver,
+EoO,Bad Bunny,
+Runaway,AURORA,
+Best Day Of My Life,American Authors,
+idontwannabeyouanymore,Billie Eilish,
+Atlantis,Seafret,
+Ivy,Frank Ocean,
+What Is Love (Original 7' Mix),Haddaway,
+The Middle,Jimmy Eat World,
+The Next Episode,Dr. Dre,
+Human,Rag'n'Bone Man,
+Firestone,Kygo,
+Head & Heart,Joel Corry,
+Going Bad,Meek Mill,
+Boulevard of Broken Dreams,Green Day,
+Forever Young,Alphaville,
+Infinity,Jaymes Young,
+Stairway to Heaven,Led Zeppelin,
+Fade Into You,Mazzy Star,
+Escapism.,RAYE,
+Or Nah,Ty Dolla $ign,
+FourFiveSeconds,Rihanna,
+Send My Love (To Your New Lover),Adele,
+Kings & Queens,Ava Max,
+Candy Shop,50 Cent,
+I Hate Everything About You,Three Days Grace,
+Teenagers,My Chemical Romance,
+Wake Up in the Sky,Bruno Mars,
+Te Boté,Nio Garcia,
+Delicate,Taylor Swift,
+What You Know Bout Love,Pop Smoke,
+Use Somebody,Kings of Leon,
+Dance The Night,Dua Lipa,
+Lost in the Fire,Gesaffelstein,
+Jimmy Cooks,Drake,
+Feliz Cumpleaños Ferxxo,Feid,
+We Can't Stop,Miley Cyrus,
+Fast Car,Jonas Blue,
+It's You,Ali Gatie,
+July,Noah Cyrus,
+Not Allowed,TV Girl,
+Gimme More,Britney Spears,
+Rewrite The Stars,James Arthur,
+Maneater,Nelly Furtado,
+Numb / Encore,JAŸ-Z,
+Drops Of Jupiter,Train,
+Levels,Avicii,
+Without You,Avicii,
+Black Beatles,Rae Sremmurd,
+Pink Pony Club,Chappell Roan,
+Nobody Gets Me,SZA,
+I Kissed A Girl,Katy Perry,
+It's My Life,Bon Jovi,
+No Guidance,Chris Brown,
+Where Have You Been,Rihanna,
+Like I'm Gonna Lose You,Meghan Trainor,
+Smooth Criminal,Michael Jackson,
+Sucker for Pain,Lil Wayne,
+Amanece,Anuel AA,
+Not Afraid,Eminem,
+Waves,Mr. Probz,
+Bye Bye Bye,*NSYNC,
+Wrecking Ball,Miley Cyrus,
+DESPECHÁ,ROSALÍA,
+PERRO NEGRO,Bad Bunny,
+Song 2,Blur,
+Often,The Weeknd,
+Exchange,Bryson Tiller,
+EARFQUAKE,"Tyler, The Creator",
+Hey Brother,Avicii,
+My Girl,The Temptations,
+abcdefu,GAYLE,
+These Days,Rudimental,
+West Coast,Lana Del Rey,
+"Another Brick in the Wall, Pt. 2",Pink Floyd,
+Where Are Ü Now,Jack Ü,
+3 Nights,Dominic Fike,
+Messy,Lola Young,
+On The Floor,Jennifer Lopez,
+Calma,Pedro Capó,
+Steal My Girl,One Direction,
+ZEZE,Kodak Black,
+My House,Flo Rida,
+Break Free,Ariana Grande,
+God is a woman,Ariana Grande,
+Middle,DJ Snake,
+Fast Car,Tracy Chapman,
+Boys Don't Cry,The Cure,
+Elastic Heart,Sia,
+Se Preparó,Ozuna,
+Murder on My Mind,YNW Melly,
+K.,Cigarettes After Sex,
+Nonstop,Drake,
+Wicked Game,Chris Isaak,
+I Want You Back,The Jackson 5,
+Mr. Blue Sky,Electric Light Orchestra,
+Where Is My Mind?,Pixies,
+Break from Toronto,PARTYNEXTDOOR,
+Time After Time,Cyndi Lauper,
+Kids,MGMT,
+You Are The Reason,Calum Scott,
+CHIHIRO,Billie Eilish,
+Master of Puppets,Metallica,
+Wild Ones,Flo Rida,
+Yes Indeed,Lil Baby,
+Somebody Told Me,The Killers,
+Sunsetz,Cigarettes After Sex,
+Judas,Lady Gaga,
+One Step Closer,Linkin Park,
+Too Many Nights,Metro Boomin,
+Friends,Chase Atlantic,
+Still into You,Paramore,
+"jealousy, jealousy",Olivia Rodrigo,
+Dancing In the Dark,Bruce Springsteen,
+When It Rains It Pours,Luke Combs,
+double take,Dhruv,
+The Way Life Goes,Lil Uzi Vert,
+Hey Mor,Ozuna,
+Don't You (Forget About Me),Simple Minds,
+No One Noticed,The Marías,
+Killing In The Name,Rage Against The Machine,
+Starving,Hailee Steinfeld,
+Headlines,Drake,
+Cigarettes out the Window,TV Girl,
+Bored,Billie Eilish,
+Love In The Dark,Adele,
+From The Start,Laufey,
+Slide,Calvin Harris,
+Rewrite The Stars,Zac Efron,
+Nothing Breaks Like a Heart,Mark Ronson,
+Total Eclipse of the Heart,Bonnie Tyler,
+Reflections,The Neighbourhood,
+Dilemma,Nelly,
+Wake Me Up Before You Go-Go,Wham!,
+Dior,Pop Smoke,
+Oops!...I Did It Again,Britney Spears,
+Am I Wrong,Nico & Vinz,
+Borderline,Tame Impala,
+Don't Dream It's Over,Crowded House,
+Perfect Strangers,Jonas Blue,
+Meet Me Halfway,Black Eyed Peas,
+Perfect,One Direction,
+Panda,Desiigner,
+All Too Well (10 Minute Version) (Taylor's Version),Taylor Swift,
+Tiroteo,Marc Seguí,
+Runaway,Kanye West,
+Like a Stone,Audioslave,
+Solo,Clean Bandit,
+CLASSY 101,Feid,
+Physical,Dua Lipa,
+Swalla,Jason Derulo,
+Rap God,Eminem,
+Brooklyn Baby,Lana Del Rey,
+Dancing in the Moonlight,Toploader,
+No One,Alicia Keys,
+Want to Want Me,Jason Derulo,
+Washing Machine Heart,Mitski,
+Stargazing,Myles Smith,
+Heart Attack,Demi Lovato,
+QUE ONDA,Calle 24,
+Lost on You,LP,
+Break Stuff,Limp Bizkit,
+So Sick,Ne-Yo,
+La Santa,Bad Bunny,
+Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,
+Eenie Meenie,Sean Kingston,
+Eenie Meenie,Justin Bieber,
+bellyache,Billie Eilish,
+How You Like That,BLACKPINK,
+For The Night,Pop Smoke,
+Moonlight,Kali Uchis,
+Les,Childish Gambino,
+White Ferrari,Frank Ocean,
+Lo Siento BB:/,Tainy,
+AMARGURA,KAROL G,
+a lot,21 Savage,
+Love Story (Taylor’s Version),Taylor Swift,
+Bank Account,21 Savage,
+Somewhere I Belong,Linkin Park,
+Crazy Little Thing Called Love,Queen,
+Versace on the Floor,Bruno Mars,
+Duality,Slipknot,
+Clint Eastwood,Gorillaz,
+Sorry Not Sorry,Demi Lovato,
+Teenage Dream,Katy Perry,
+It's the Most Wonderful Time of the Year,Andy Williams,
+Rain On Me,Lady Gaga,
+Tongue Tied,GROUPLOVE,
+Issues,Julia Michaels,
+On Top Of The World,Imagine Dragons,
+Wildest Dreams,Taylor Swift,
+Heartless,The Weeknd,
+Nothin’ on You,B.o.B,
+fukumean,Gunna,
+Jealous,Eyedress,
+MAMIII,Becky G,
+Home,Edward Sharpe & The Magnetic Zeros,
+Fortnight,Taylor Swift,
+Stole the Show,Kygo,
+La Plena,W Sound,
+Promises,Calvin Harris,
+Bailando,Enrique Iglesias,
+Friday,Riton,
+Soltera,Lunay,
+Swimming Pools (Drank),Kendrick Lamar,
+Landslide,Fleetwood Mac,
+Columbia,Quevedo,
+"I Love You, I'm Sorry",Gracie Abrams,
+Maneater,Daryl Hall & John Oates,
+Si Estuviésemos Juntos,Bad Bunny,
+"10,000 Hours",Dan + Shay,
+snowfall,Øneheart,
+Bad Moon Rising,Creedence Clearwater Revival,
+I Wonder,Kanye West,
+Never Be the Same,Camila Cabello,
+Breaking Me,Topic,
+This Town,Niall Horan,
+Teenage Dirtbag,Wheatus,
+POWER,Kanye West,
+Paparazzi,Lady Gaga,
+X,Nicky Jam,
+Fluorescent Adolescent,Arctic Monkeys,
+Say Yes To Heaven,Lana Del Rey,
+Propuesta Indecente,Romeo Santos,
+Evergreen,Richy Mitch & The Coal Miners,
+Hate It Or Love It,The Game,
+Saturn,SZA,
+Heaven,Bryan Adams,
+About You,The 1975,
+Impossible,James Arthur,
+Your Song,Elton John,
+Misery Business,Paramore,
+Say My Name,Destiny's Child,
+Telephone,Lady Gaga,
+More Than a Feeling,Boston,
+Pray For Me,The Weeknd,
+Drowning,A Boogie Wit da Hoodie,
+Back To You,Selena Gomez,
+Toosie Slide,Drake,
+family ties,Baby Keem,
+Otra Vez,Zion & Lennox,
+Savage Love (Laxed,Jawsh 685,
+PRIDE.,Kendrick Lamar,
+Duvet,bôa,
+Disturbia,Rihanna,
+Mo Bamba,Sheck Wes,
+Beautiful Girls,Sean Kingston,

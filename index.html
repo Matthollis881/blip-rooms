@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blip</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="singer" viewBox="0 0 120 220">
+  <g fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+   <circle cx="58" cy="30" r="15" stroke="none"/>
+   <path d="M44 22 Q38 46 30 60 Q52 48 58 18Z" stroke="none"/>
+   <path d="M58 54 L58 112" stroke-width="32" fill="none"/>
+   <path d="M42 100 L74 100 L84 140 L32 140Z" stroke="none"/>
+   <path d="M50 140 L44 207" stroke-width="14" fill="none"/>
+   <path d="M66 140 L76 207" stroke-width="14" fill="none"/>
+   <path d="M68 68 L90 58 L88 32" stroke-width="10" fill="none"/>
+   <circle cx="88" cy="24" r="8" stroke="none"/>
+   <path d="M48 68 L32 94 L36 122" stroke-width="10" fill="none"/>
+  </g>
+ </symbol>
+ <symbol id="guitarist" viewBox="0 0 170 220">
+  <g fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+   <circle cx="66" cy="30" r="15" stroke="none"/>
+   <path d="M66 54 L66 116" stroke-width="32" fill="none"/>
+   <path d="M62 116 L50 206" stroke-width="15" fill="none"/>
+   <path d="M70 116 L90 206" stroke-width="15" fill="none"/>
+   <ellipse cx="92" cy="122" rx="27" ry="19" transform="rotate(-18 92 122)" stroke="none"/>
+   <path d="M110 112 L156 68" stroke-width="7" fill="none"/>
+   <circle cx="158" cy="64" r="6" stroke="none"/>
+   <path d="M74 68 L108 86 L138 76" stroke-width="10" fill="none"/>
+   <path d="M58 68 L62 98 L88 118" stroke-width="10" fill="none"/>
+  </g>
+ </symbol>
+ <symbol id="dj" viewBox="0 0 170 220">
+  <g fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+   <circle cx="85" cy="40" r="15" stroke="none"/>
+   <path d="M67 40 Q85 6 103 40" stroke-width="5" fill="none"/>
+   <circle cx="67" cy="44" r="7" stroke="none"/><circle cx="103" cy="44" r="7" stroke="none"/>
+   <path d="M85 64 L85 156" stroke-width="36" fill="none"/>
+   <path d="M70 80 L54 120 L52 148" stroke-width="10" fill="none"/>
+   <path d="M100 80 L116 120 L118 148" stroke-width="10" fill="none"/>
+   <rect x="8" y="150" width="154" height="70" rx="6" stroke="none"/>
+   <ellipse cx="50" cy="150" rx="26" ry="7" stroke="none"/>
+   <ellipse cx="120" cy="150" rx="26" ry="7" stroke="none"/>
+  </g>
+ </symbol>
+</svg>
+<div class="deco" aria-hidden="true">
+ <div class="glow"></div>
+ <svg class="beams" viewBox="0 0 100 100" preserveAspectRatio="none">
+  <defs><linearGradient id="bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+   <linearGradient id="bm-pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5ccd" stop-opacity=".55"/><stop offset="1" stop-color="#ff5ccd" stop-opacity="0"/></linearGradient>
+   <linearGradient id="bm-aqua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ce1e6" stop-opacity=".55"/><stop offset="1" stop-color="#5ce1e6" stop-opacity="0"/></linearGradient></defs>
+  <polygon class="beam b1" points="9,0 13,0 26,100 2,100" fill="url(#bm)"/>
+  <polygon class="beam b3" points="31,0 35,0 45,100 21,100" fill="url(#bm-pink)"/>
+  <polygon class="beam b4" points="65,0 69,0 79,100 55,100" fill="url(#bm-aqua)"/>
+  <polygon class="beam b2" points="87,0 91,0 98,100 74,100" fill="url(#bm)"/>
+ </svg>
+ <span class="n" style="left:6vw;top:14vh">♪</span><span class="n" style="left:15vw;top:34vh">♫</span>
+ <span class="n" style="right:7vw;top:20vh">♫</span><span class="n" style="right:16vw;top:42vh">♪</span>
+ <div class="side lt"><svg class="fig" style="aspect-ratio:120/220"><use href="#singer"/></svg><svg class="fig sm b" style="aspect-ratio:170/220;margin-left:-26px"><use href="#guitarist"/></svg></div>
+ <div class="side rt"><svg class="fig sm b flip" style="aspect-ratio:170/220;margin-right:-26px"><use href="#dj"/></svg><svg class="fig flip" style="aspect-ratio:120/220"><use href="#singer"/></svg></div>
+</div>
+<div id="app"></div>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
