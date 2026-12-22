@@ -74,8 +74,12 @@ async function playClip(len) {
 function busy(text) { app.innerHTML = `<div class="wrap"><div class="logo">blip<span>.</span></div><p class="tag">${esc(text)}</p></div>`; }
 
 function connect() {
-  app.innerHTML = `<div class="wrap"><div class="logo">blip<span>.</span></div>
+  document.body.classList.add('party');   // the stage show (swinging spotlights, dancing figures) runs behind the title
+  const letters = [...'blip'].map((c, i) => `<i style="--i:${i}">${c}</i>`).join('');
+  const bars = Array.from({ length: 11 }, (_, i) => `<b style="--i:${i}"></b>`).join('');
+  app.innerHTML = `<div class="wrap"><div class="logo">${letters}<span>.</span></div>
   <p class="tag">Name that tune. The fewer seconds you need, the more you score.</p>
+  <div class="eq" aria-hidden="true">${bars}</div>
   <div class="stack"><button class="play" data-act="login">Log in with Spotify</button>
   <button class="play sec" data-act="demo">Try with demo tunes</button></div>
   ${S.msg ? `<div class="errbox">${esc(S.msg)}</div>` : ''}
@@ -141,6 +145,7 @@ function modalHtml(poolSize) {
 
 function home() {
   stopAudio(); G = null; T = null;
+  document.body.classList.remove('party');
   const spot = S.kind === 'spotify';
   const pool = filtered();
   const ready = spot ? (S.player === 'ready' && pool.length >= ROUNDS) : true;

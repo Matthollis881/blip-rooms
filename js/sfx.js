@@ -149,57 +149,97 @@ export function hush() {
 }
 
 // ---------- title screen and lobby music ----------
-// A light, looping chord progression (Cmaj7, Am7, Fmaj7, G6) with a soft pad, a plucked arpeggio and a gentle echo.
-// It plays whenever the title screen, the menu or an online lobby is showing, and fades out when a game starts.
+// An upbeat loop at 124 beats a minute (Am, F, C, G): kick on every beat, claps, hi-hats, a driving bass, bright chord
+// stabs and a sparkling arpeggio with an echo. It plays whenever the title screen, the menu or an online lobby is
+// showing, and fades out when a game starts.
 const CHORDS = [
-  { bass: 48, tones: [60, 64, 67, 71] },
-  { bass: 45, tones: [57, 60, 64, 67] },
-  { bass: 41, tones: [53, 57, 60, 64] },
-  { bass: 43, tones: [55, 59, 62, 64] },
+  { bass: 45, tones: [57, 60, 64] },   // Am
+  { bass: 41, tones: [57, 60, 65] },   // F
+  { bass: 48, tones: [55, 60, 64] },   // C
+  { bass: 43, tones: [55, 59, 62] },   // G
 ];
-const BEAT = 60 / 88;
-const ARP = [0, 1, 2, 3, 2, 1, 2, 1];
+const BEAT = 60 / 124, EIGHTH = BEAT / 2;
+const ARP = [0, 1, 2, 1, 2, 1, 0, 1];
+const BASS_STEPS = [1, 0.55, 0.8, 0.55, 1, 0.55, 0.8, 0.7];     // how hard each eighth note is played
 let menu = null;          // the running music: its volume control, timer and where it has scheduled up to
 let muted = false;
+let noise = null;
 try { muted = localStorage.getItem('blip-music-off') === '1'; } catch { /* storage blocked */ }
 
-function tone(freq, t, len, type, volume, out, attack = 0.01) {
+function tone(freq, t, len, type, volume, out, attack = 0.01, cutoff = 0) {
   const osc = ctx.createOscillator(), gain = ctx.createGain();
   osc.type = type;
   osc.frequency.setValueAtTime(freq, t);
   gain.gain.setValueAtTime(0.0001, t);
   gain.gain.linearRampToValueAtTime(volume, t + attack);
   gain.gain.exponentialRampToValueAtTime(0.0001, t + len);
-  osc.connect(gain).connect(out);
+  let end = gain;
+  if (cutoff) { const f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = cutoff; osc.connect(f).connect(gain); } else osc.connect(gain);
+  end.connect(out);
   osc.start(t);
   osc.stop(t + len + 0.05);
 }
 
+function kick(t, out) {
+  const osc = ctx.createOscillator(), gain = ctx.createGain();
+  osc.frequency.setValueAtTime(160, t);
+  osc.frequency.exponentialRampToValueAtTime(42, t + 0.13);
+  gain.gain.setValueAtTime(0.95, t);
+  gain.gain.exponentialRampToValueAtTime(0.001, t + 0.3);
+  osc.connect(gain).connect(out);
+  osc.start(t); osc.stop(t + 0.35);
+}
+
+function hiss(t, len, volume, freq, kind, out) {
+  noise = noise || (() => {
+    const buf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate), data = buf.getChannelData(0);
+    for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
+    return buf;
+  })();
+  const src = ctx.createBufferSource(), filter = ctx.createBiquadFilter(), gain = ctx.createGain();
+  src.buffer = noise; src.loop = true;
+  filter.type = kind; filter.frequency.value = freq; filter.Q.value = kind === 'bandpass' ? 0.9 : 0.5;
+  gain.gain.setValueAtTime(volume, t);
+  gain.gain.exponentialRampToValueAtTime(0.001, t + len);
+  src.connect(filter).connect(gain).connect(out);
+  src.start(t, Math.random()); src.stop(t + len + 0.02);
+}
+
 function scheduleBar(m, index) {
-  const chord = CHORDS[index % CHORDS.length], t0 = m.next, bar = BEAT * 4;
-  tone(hz(chord.bass), t0, bar * 0.95, 'sine', 0.16, m.out, 0.05);
-  for (const n of chord.tones) {
-    tone(hz(n), t0, bar * 1.05, 'triangle', 0.035, m.out, 0.5);
-    tone(hz(n) * 1.004, t0, bar * 1.05, 'sine', 0.03, m.out, 0.6);
+  const chord = CHORDS[index % CHORDS.length], t0 = m.next;
+  for (let beat = 0; beat < 4; beat++) {
+    const t = t0 + beat * BEAT;
+    kick(t, m.out);
+    if (beat % 2 === 1) hiss(t, 0.22, 0.34, 1900, 'bandpass', m.out);          // clap on 2 and 4
+    hiss(t + EIGHTH, 0.05, 0.13, 7500, 'highpass', m.out);                      // open hat between the beats
+    hiss(t, 0.03, 0.05, 8500, 'highpass', m.out);
   }
-  ARP.forEach((pick, i) => tone(hz(chord.tones[pick] + 12), t0 + i * BEAT / 2, 0.9, 'sine', 0.06, m.send, 0.006));
-  m.next += bar;
+  for (let i = 0; i < 8; i++) {
+    const t = t0 + i * EIGHTH;
+    const octave = i === 3 || i === 7 ? 12 : 0;
+    tone(hz(chord.bass + octave), t, EIGHTH * 0.9, 'sawtooth', 0.2 * BASS_STEPS[i], m.out, 0.008, 420);
+    tone(hz(chord.tones[ARP[i] % 3] + 12), t, 0.5, 'triangle', 0.075, m.send, 0.005);
+    tone(hz(chord.tones[(ARP[i] + 1) % 3] + 24), t + EIGHTH * 0.5, 0.25, 'sine', 0.03, m.send, 0.005);
+  }
+  for (const step of [0, 3, 6]) {                                              // chord stabs on a push rhythm
+    for (const n of chord.tones) tone(hz(n + 12), t0 + step * EIGHTH, EIGHTH * 1.4, 'sawtooth', 0.04, m.send, 0.006, 2600);
+  }
+  m.next += BEAT * 4;
 }
 
 function startMenu() {
   if (menu || !start() || ctx.state !== 'running') return;
   const out = ctx.createGain(), send = ctx.createGain(), delay = ctx.createDelay(1), feedback = ctx.createGain();
-  const filter = ctx.createBiquadFilter();
-  filter.type = 'lowpass'; filter.frequency.value = 2400;
-  delay.delayTime.value = BEAT * 0.75; feedback.gain.value = 0.32;
+  const comp = ctx.createDynamicsCompressor();      // keeps the drums punchy without clipping
+  comp.threshold.value = -16; comp.ratio.value = 4; comp.attack.value = 0.005; comp.release.value = 0.15;
+  delay.delayTime.value = EIGHTH * 1.5; feedback.gain.value = 0.3;
   send.connect(out); send.connect(delay); delay.connect(feedback).connect(delay); delay.connect(out);
-  out.connect(filter).connect(ctx.destination);
+  out.connect(comp).connect(ctx.destination);
   out.gain.setValueAtTime(0.0001, ctx.currentTime);
-  out.gain.linearRampToValueAtTime(0.5, ctx.currentTime + 2);
-  const m = menu = { out, send, filter, next: ctx.currentTime + 0.1, bar: 0, timer: 0 };
+  out.gain.linearRampToValueAtTime(0.85, ctx.currentTime + 1.2);
+  const m = menu = { out, send, filter: comp, next: ctx.currentTime + 0.1, bar: 0, timer: 0 };
   m.timer = setInterval(() => { while (m.next < ctx.currentTime + 1) scheduleBar(m, m.bar++); }, 200);
 }
-
 function stopMenu() {
   const m = menu; menu = null;
   if (!m) return;
