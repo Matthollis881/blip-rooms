@@ -274,6 +274,7 @@ export class SpotifySource {
   // Load the song and park it, paused, at the clip start (silently).
   async cue(song, mode) {
     this.runId++;
+    await this.halting;
     await this.player.pause().catch(() => {});
     const start = this.startMs(song, mode);
     await this.player.setVolume(0);
@@ -292,6 +293,7 @@ export class SpotifySource {
 
   // Play `len` seconds from the clip start. Resolves when the clip ends or is stopped.
   async play(song, mode, len, onTick) {
+    await this.halting;
     const start = this.startMs(song, mode);
     if (!this.cued || this.cued.id !== song.id || this.cued.start !== start) await this.cue(song, mode);
     const run = ++this.runId;
@@ -318,6 +320,7 @@ export class SpotifySource {
 
   // Reveal music: play the recognisable part of the song with a gentle fade-in, until stopped.
   async playOpen(song) {
+    await this.halting;
     if (!this.cued || this.cued.id !== song.id) await this.cue(song, 'preview');
     const run = ++this.runId;
     const start = this.startMs(song, 'preview');
@@ -348,6 +351,7 @@ export class SpotifySource {
     if (asked !== this.stops) return;      // already left the screen
     ++this.runId;
     this.cued = null;
+    await this.halting;
     await this.player.setVolume(this.vol);
     await api(`/me/player/play?device_id=${this.deviceId}`, { method: 'PUT', body: { uris: [song.uri], position_ms: ANTHEM_FROM_MS } });
     if (asked !== this.stops) return void this.player.pause();
@@ -359,6 +363,7 @@ export class SpotifySource {
     this.runId++;
     const p = this.player;
     if (!p) return;
-    p.pause().catch(() => {}).then(() => p.setVolume(this.vol)).catch(() => {});
+    // Whatever plays next waits for this to finish, or its pause could land after the next song has started.
+    this.halting = Promise.resolve(p.pause()).catch(() => {}).then(() => p.setVolume(this.vol)).catch(() => {});
   }
 }
