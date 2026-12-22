@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: blip-rooms
+    runtime: python
+    plan: starter            # always on; the free plan goes to sleep and would drop games
+    buildCommand: echo "nothing to install"
+    startCommand: python -B cloud.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: BLIP_HOST_KEY
+        generateValue: true
+      - key: BLIP_PUBLIC_URL
+        sync: false           # you type this in once, after Render shows the address
