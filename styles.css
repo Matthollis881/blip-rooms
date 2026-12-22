@@ -339,7 +339,7 @@ select{width:100%;margin-top:10px;background:#3a1a8a;border:1px solid var(--line
 .logo i{display:inline-block;font-style:normal;animation:logo-hop 1.8s calc(var(--i) * .14s) ease-in-out infinite}
 .logo span{display:inline-block;animation:dot-pulse 1.2s ease-in-out infinite}
 .eq{display:flex;align-items:flex-end;justify-content:center;gap:6px;height:46px;margin:6px auto 14px}
-.eq b{width:7px;height:100%;border-radius:4px;background:linear-gradient(180deg,var(--acc),#6d3cff);transform-origin:bottom;transform:scaleY(.2);animation:eq-bounce calc(.7s + (var(--i) % 4) * .17s) calc(var(--i) * -.13s) ease-in-out infinite alternate}
+.eq b{width:7px;height:100%;border-radius:4px;background:linear-gradient(180deg,var(--acc),#6d3cff);transform-origin:bottom;transform:scaleY(.2);animation:eq-bounce var(--d,.9s) calc(var(--i) * -.13s) ease-in-out infinite alternate}
 @keyframes logo-hop{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-.14em)}}
 @keyframes dot-pulse{0%,100%{transform:scale(1);text-shadow:0 0 0 transparent}50%{transform:scale(1.35);text-shadow:0 0 .35em var(--acc)}}
 @keyframes eq-bounce{from{transform:scaleY(.15)}to{transform:scaleY(1)}}

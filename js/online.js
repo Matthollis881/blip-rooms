@@ -158,6 +158,7 @@ const LEVELS = { easy: 'Shower Singer', medium: 'Playlist Pro', hard: 'Headliner
 const cpuRow = () => (X.ko ? `<div class="cpurow"><span>Add a CPU player:</span>${Object.entries(LEVELS).map(([k, name]) => `<button class="chip" data-cpu="${k}">${name}</button>`).join('')}<button class="chip" data-cpu="">Remove</button></div><p class="note">From easiest to toughest.</p>` : '');
 function draw() {
   const esc = X.esc;
+  if (R.phase === 'lobby') document.body.classList.add('party');   // the stage show runs behind the lobby too
   const top = `<div class="top"><button class="link" data-act="onexit">← End game</button><span class="pill">${X.ko ? 'Knockout' : 'Online'} · ${X.mode === 'intro' ? 'Intro' : 'Preview'}</span><span class="stat">${R.code && !X.solo ? 'Code ' + R.code : ''}</span></div>`;
   const err = R.error ? `<div class="errbox">${esc(R.error)}</div>` : '';
   let body = '';
