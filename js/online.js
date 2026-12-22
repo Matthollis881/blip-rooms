@@ -323,7 +323,7 @@ async function reveal() {
   // While this is being tracked down: a small line of what the reveal music did, shown on the reveal screen.
   for (const wait of [1500, 4500]) setTimeout(() => {
     const el = document.getElementById('musictrail'); const t = X.src.trail;
-    if (el && t && R === run && tok === R.tok) el.textContent = 'Music: ' + t.join(' > ');
+    if (el && t && R === run && tok === R.tok && location.hash === '#debug') el.textContent = 'Music: ' + t.join(' > ');
   }, wait);
 }
 
