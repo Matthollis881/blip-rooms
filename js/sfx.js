@@ -147,3 +147,89 @@ export function hush() {
   band?.disconnect();
   band = null;
 }
+
+// ---------- title screen and lobby music ----------
+// A light, looping chord progression (Cmaj7, Am7, Fmaj7, G6) with a soft pad, a plucked arpeggio and a gentle echo.
+// It plays whenever the title screen, the menu or an online lobby is showing, and fades out when a game starts.
+const CHORDS = [
+  { bass: 48, tones: [60, 64, 67, 71] },
+  { bass: 45, tones: [57, 60, 64, 67] },
+  { bass: 41, tones: [53, 57, 60, 64] },
+  { bass: 43, tones: [55, 59, 62, 64] },
+];
+const BEAT = 60 / 88;
+const ARP = [0, 1, 2, 3, 2, 1, 2, 1];
+let menu = null;          // the running music: its volume control, timer and where it has scheduled up to
+let muted = false;
+try { muted = localStorage.getItem('blip-music-off') === '1'; } catch { /* storage blocked */ }
+
+function tone(freq, t, len, type, volume, out, attack = 0.01) {
+  const osc = ctx.createOscillator(), gain = ctx.createGain();
+  osc.type = type;
+  osc.frequency.setValueAtTime(freq, t);
+  gain.gain.setValueAtTime(0.0001, t);
+  gain.gain.linearRampToValueAtTime(volume, t + attack);
+  gain.gain.exponentialRampToValueAtTime(0.0001, t + len);
+  osc.connect(gain).connect(out);
+  osc.start(t);
+  osc.stop(t + len + 0.05);
+}
+
+function scheduleBar(m, index) {
+  const chord = CHORDS[index % CHORDS.length], t0 = m.next, bar = BEAT * 4;
+  tone(hz(chord.bass), t0, bar * 0.95, 'sine', 0.16, m.out, 0.05);
+  for (const n of chord.tones) {
+    tone(hz(n), t0, bar * 1.05, 'triangle', 0.035, m.out, 0.5);
+    tone(hz(n) * 1.004, t0, bar * 1.05, 'sine', 0.03, m.out, 0.6);
+  }
+  ARP.forEach((pick, i) => tone(hz(chord.tones[pick] + 12), t0 + i * BEAT / 2, 0.9, 'sine', 0.06, m.send, 0.006));
+  m.next += bar;
+}
+
+function startMenu() {
+  if (menu || !start() || ctx.state !== 'running') return;
+  const out = ctx.createGain(), send = ctx.createGain(), delay = ctx.createDelay(1), feedback = ctx.createGain();
+  const filter = ctx.createBiquadFilter();
+  filter.type = 'lowpass'; filter.frequency.value = 2400;
+  delay.delayTime.value = BEAT * 0.75; feedback.gain.value = 0.32;
+  send.connect(out); send.connect(delay); delay.connect(feedback).connect(delay); delay.connect(out);
+  out.connect(filter).connect(ctx.destination);
+  out.gain.setValueAtTime(0.0001, ctx.currentTime);
+  out.gain.linearRampToValueAtTime(0.5, ctx.currentTime + 2);
+  const m = menu = { out, send, filter, next: ctx.currentTime + 0.1, bar: 0, timer: 0 };
+  m.timer = setInterval(() => { while (m.next < ctx.currentTime + 1) scheduleBar(m, m.bar++); }, 200);
+}
+
+function stopMenu() {
+  const m = menu; menu = null;
+  if (!m) return;
+  clearInterval(m.timer);
+  m.out.gain.cancelScheduledValues(ctx.currentTime);
+  m.out.gain.setValueAtTime(m.out.gain.value, ctx.currentTime);
+  m.out.gain.linearRampToValueAtTime(0.0001, ctx.currentTime + 0.6);
+  setTimeout(() => { try { m.filter.disconnect(); m.out.disconnect(); } catch { /* already gone */ } }, 900);
+}
+
+// Call once. Watches which screen is showing and starts or stops the music to suit.
+export function menuMusic() {
+  const button = document.createElement('button');
+  button.id = 'musicbtn'; button.type = 'button';
+  button.addEventListener('click', () => {
+    muted = !muted;
+    try { localStorage.setItem('blip-music-off', muted ? '1' : '0'); } catch { /* ignore */ }
+    check();
+  });
+  document.body.appendChild(button);
+  const check = () => {
+    const onMenu = !!document.querySelector('.logo, #onstart');
+    button.hidden = !onMenu;
+    button.textContent = muted ? '\u266A\u0338' : '\u266A';
+    button.title = muted ? 'Turn the music on' : 'Turn the music off';
+    button.classList.toggle('off', muted);
+    if (onMenu && !muted) startMenu(); else stopMenu();
+  };
+  // Browsers only allow sound after a click or key press, so the music begins with the first one.
+  for (const ev of ['pointerdown', 'keydown']) addEventListener(ev, () => { if (!menu) check(); }, { capture: true });
+  setInterval(check, 400);
+  check();
+}

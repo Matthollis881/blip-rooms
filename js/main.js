@@ -708,6 +708,7 @@ app.addEventListener('keydown', (e) => {
 });
 
 // ---------- boot ----------
+sfx.menuMusic();
 (async function boot() {
   if (location.hostname === 'localhost') { location.replace(location.href.replace('localhost', '127.0.0.1')); return; }
   const cb = await auth.handleCallback();
