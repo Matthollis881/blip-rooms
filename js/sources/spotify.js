@@ -339,6 +339,14 @@ export class SpotifySource {
     if (run !== this.runId) { mark('cancelled while loading'); return; }
     if (!heard) { mark('never started'); throw new Error(this.lastError || 'Spotify would not play the song. Press Next song, or try again.'); }
     mark('playing');
+    // Note anything that pauses the player from here on, and which function asked for it.
+    const realPause = this.player.pause.bind(this.player);
+    this.player.pause = (...a) => {
+      const who = (new Error().stack || '').split('\n').slice(2, 5).map((l) => (l.match(/at (?:async )?([\w.<>]+)/) || [, '?'])[1]).join('<');
+      mark('PAUSE asked by ' + who);
+      return realPause(...a);
+    };
+    setTimeout(() => { this.player.pause = realPause; }, 6000);
     document.body.classList.add('party');
     for (let i = 1; i <= 8 && run === this.runId; i++) {
       await this.player.setVolume(this.vol * i / 8);
